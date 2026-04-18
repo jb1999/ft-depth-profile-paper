@@ -1,0 +1,275 @@
+{
+  "model": "bert-base",
+  "timestamp": "2026-04-05T17:52:17.697287",
+  "seed": 42,
+  "n_batches": 2000,
+  "n_samples": 64000,
+  "metrics": {
+    "o1_mlm": {
+      "cosine_768": 0.0,
+      "cosine_128": 0.0,
+      "cosine_32": 0.0,
+      "pearson_correlation": 0.0,
+      "fisher_rep_cosine": 0.0,
+      "gradient_procrustes": 0.0
+    },
+    "o2_nsp": {
+      "cosine_768": 0.9703095629811287,
+      "cosine_128": 1.0671618282794952,
+      "cosine_32": 0.9548831582069397,
+      "pearson_correlation": 0.97049555554986,
+      "fisher_rep_cosine": 0.49615103006362915,
+      "gradient_procrustes": 1.4060282213443058
+    },
+    "o3_span_denoise": {
+      "cosine_768": 0.030780792236328125,
+      "cosine_128": 0.02385348081588745,
+      "cosine_32": 0.042054176330566406,
+      "pearson_correlation": 0.03053116798400879,
+      "fisher_rep_cosine": 0.0035132169723510742,
+      "gradient_procrustes": 1.318937433520314
+    },
+    "o4_simcse": {
+      "cosine_768": 1.4837344884872437,
+      "cosine_128": 1.5582924485206604,
+      "cosine_32": 1.3809567093849182,
+      "pearson_correlation": 1.4837139248847961,
+      "fisher_rep_cosine": 0.8980168104171753,
+      "gradient_procrustes": 1.3546778618536146
+    },
+    "o5_barlow_twins": {
+      "cosine_768": 1.0000057181614466,
+      "cosine_128": 0.9999736934441898,
+      "cosine_32": 0.9999458623096871,
+      "pearson_correlation": 1.0000057480256146,
+      "fisher_rep_cosine": 0.05891960859298706,
+      "gradient_procrustes": 1.343800429064255
+    }
+  },
+  "split_half": {
+    "o1_mlm": {
+      "half_1": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      },
+      "half_2": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      }
+    },
+    "o2_nsp": {
+      "half_1": {
+        "cosine_768": 0.9708741772919893,
+        "cosine_128": 1.0688598155975342,
+        "cosine_32": 0.9478599578142166,
+        "pearson_correlation": 0.9710199311375618,
+        "fisher_rep_cosine": 0.5071241855621338,
+        "gradient_procrustes": 1.4039598388587526
+      },
+      "half_2": {
+        "cosine_768": 0.9698547702282667,
+        "cosine_128": 1.0651742815971375,
+        "cosine_32": 0.9617194533348083,
+        "pearson_correlation": 0.9700798410922289,
+        "fisher_rep_cosine": 0.4852290749549866,
+        "gradient_procrustes": 1.4038240658915857
+      }
+    },
+    "o3_span_denoise": {
+      "half_1": {
+        "cosine_768": 0.03438162803649902,
+        "cosine_128": 0.025540471076965332,
+        "cosine_32": 0.049547672271728516,
+        "pearson_correlation": 0.03416633605957031,
+        "fisher_rep_cosine": 0.0036776065826416016,
+        "gradient_procrustes": 1.2940719602819895
+      },
+      "half_2": {
+        "cosine_768": 0.03135061264038086,
+        "cosine_128": 0.02690333127975464,
+        "cosine_32": 0.039518892765045166,
+        "pearson_correlation": 0.031065940856933594,
+        "fisher_rep_cosine": 0.0035683512687683105,
+        "gradient_procrustes": 1.292210905689922
+      }
+    },
+    "o4_simcse": {
+      "half_1": {
+        "cosine_768": 1.484032392501831,
+        "cosine_128": 1.5632933378219604,
+        "cosine_32": 1.3892209231853485,
+        "pearson_correlation": 1.4840193092823029,
+        "fisher_rep_cosine": 0.8998189941048622,
+        "gradient_procrustes": 1.3361339202645135
+      },
+      "half_2": {
+        "cosine_768": 1.481797218322754,
+        "cosine_128": 1.5511929392814636,
+        "cosine_32": 1.371311366558075,
+        "pearson_correlation": 1.4817696809768677,
+        "fisher_rep_cosine": 0.8962028473615646,
+        "gradient_procrustes": 1.3355443721791627
+      }
+    },
+    "o5_barlow_twins": {
+      "half_1": {
+        "cosine_768": 0.9999449831157108,
+        "cosine_128": 0.9999225060091703,
+        "cosine_32": 0.9998991959291743,
+        "pearson_correlation": 0.9999449023416673,
+        "fisher_rep_cosine": 0.05883103609085083,
+        "gradient_procrustes": 1.3173677105749495
+      },
+      "half_2": {
+        "cosine_768": 1.0000706407008693,
+        "cosine_128": 1.0000228578737733,
+        "cosine_32": 0.9999944200462778,
+        "pearson_correlation": 1.0000708304796717,
+        "fisher_rep_cosine": 0.059921860694885254,
+        "gradient_procrustes": 1.316815643235217
+      }
+    }
+  },
+  "rank_ordering": {
+    "cosine_768": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o2_nsp",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "cosine_128": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o2_nsp",
+      "o4_simcse"
+    ],
+    "cosine_32": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o2_nsp",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "pearson_correlation": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o2_nsp",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "fisher_rep_cosine": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o2_nsp",
+      "o4_simcse"
+    ],
+    "gradient_procrustes": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse",
+      "o2_nsp"
+    ]
+  },
+  "split_half_rank_ordering": {
+    "half_1": {
+      "cosine_768": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_128": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o2_nsp",
+        "o4_simcse"
+      ],
+      "cosine_32": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "pearson_correlation": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "fisher_rep_cosine": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o2_nsp",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse",
+        "o2_nsp"
+      ]
+    },
+    "half_2": {
+      "cosine_768": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_128": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o2_nsp",
+        "o4_simcse"
+      ],
+      "cosine_32": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "pearson_correlation": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o2_nsp",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "fisher_rep_cosine": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o2_nsp",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse",
+        "o2_nsp"
+      ]
+    }
+  }
+}

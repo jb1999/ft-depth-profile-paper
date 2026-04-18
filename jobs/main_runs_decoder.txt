@@ -1,0 +1,136 @@
+# Main fine-tuning runs — decoder / SSM / RNN models (1 epoch): 120 runs.
+# GPT-2, OPT, Pythia, CodeGen, Mamba, RWKV x 4 objectives x 5 standard optimizer conditions.
+# Format: MODEL OBJECTIVE CONDITION
+# Seed is 42 (default). Use variance_runs.txt for seed 1, 2 replicates on Pythia-160m.
+
+# === GPT-2 medium (sequential-block decoder, 24 layers): 4 objectives x 5 conditions = 20 runs ===
+gpt2-medium o1_causal_lm standard
+gpt2-medium o1_causal_lm uniform_lr
+gpt2-medium o1_causal_lm lora
+gpt2-medium o1_causal_lm frozen_ln
+gpt2-medium o1_causal_lm frozen_interior
+gpt2-medium o3_causal_span standard
+gpt2-medium o3_causal_span uniform_lr
+gpt2-medium o3_causal_span lora
+gpt2-medium o3_causal_span frozen_ln
+gpt2-medium o3_causal_span frozen_interior
+gpt2-medium o4_simcse standard
+gpt2-medium o4_simcse uniform_lr
+gpt2-medium o4_simcse lora
+gpt2-medium o4_simcse frozen_ln
+gpt2-medium o4_simcse frozen_interior
+gpt2-medium o5_barlow_twins standard
+gpt2-medium o5_barlow_twins uniform_lr
+gpt2-medium o5_barlow_twins lora
+gpt2-medium o5_barlow_twins frozen_ln
+gpt2-medium o5_barlow_twins frozen_interior
+
+# === OPT-125m (sequential-block decoder, 12 layers): 4 objectives x 5 conditions = 20 runs ===
+opt-125m o1_causal_lm standard
+opt-125m o1_causal_lm uniform_lr
+opt-125m o1_causal_lm lora
+opt-125m o1_causal_lm frozen_ln
+opt-125m o1_causal_lm frozen_interior
+opt-125m o3_causal_span standard
+opt-125m o3_causal_span uniform_lr
+opt-125m o3_causal_span lora
+opt-125m o3_causal_span frozen_ln
+opt-125m o3_causal_span frozen_interior
+opt-125m o4_simcse standard
+opt-125m o4_simcse uniform_lr
+opt-125m o4_simcse lora
+opt-125m o4_simcse frozen_ln
+opt-125m o4_simcse frozen_interior
+opt-125m o5_barlow_twins standard
+opt-125m o5_barlow_twins uniform_lr
+opt-125m o5_barlow_twins lora
+opt-125m o5_barlow_twins frozen_ln
+opt-125m o5_barlow_twins frozen_interior
+
+# === Pythia-160m (parallel-block decoder, 12 layers): 4 objectives x 5 conditions = 20 runs ===
+pythia-160m o1_causal_lm standard
+pythia-160m o1_causal_lm uniform_lr
+pythia-160m o1_causal_lm lora
+pythia-160m o1_causal_lm frozen_ln
+pythia-160m o1_causal_lm frozen_interior
+pythia-160m o3_causal_span standard
+pythia-160m o3_causal_span uniform_lr
+pythia-160m o3_causal_span lora
+pythia-160m o3_causal_span frozen_ln
+pythia-160m o3_causal_span frozen_interior
+pythia-160m o4_simcse standard
+pythia-160m o4_simcse uniform_lr
+pythia-160m o4_simcse lora
+pythia-160m o4_simcse frozen_ln
+pythia-160m o4_simcse frozen_interior
+pythia-160m o5_barlow_twins standard
+pythia-160m o5_barlow_twins uniform_lr
+pythia-160m o5_barlow_twins lora
+pythia-160m o5_barlow_twins frozen_ln
+pythia-160m o5_barlow_twins frozen_interior
+
+# === CodeGen-350M (parallel-block decoder, 20 layers): 4 objectives x 5 conditions = 20 runs ===
+codegen-350m o1_causal_lm standard
+codegen-350m o1_causal_lm uniform_lr
+codegen-350m o1_causal_lm lora
+codegen-350m o1_causal_lm frozen_ln
+codegen-350m o1_causal_lm frozen_interior
+codegen-350m o3_causal_span standard
+codegen-350m o3_causal_span uniform_lr
+codegen-350m o3_causal_span lora
+codegen-350m o3_causal_span frozen_ln
+codegen-350m o3_causal_span frozen_interior
+codegen-350m o4_simcse standard
+codegen-350m o4_simcse uniform_lr
+codegen-350m o4_simcse lora
+codegen-350m o4_simcse frozen_ln
+codegen-350m o4_simcse frozen_interior
+codegen-350m o5_barlow_twins standard
+codegen-350m o5_barlow_twins uniform_lr
+codegen-350m o5_barlow_twins lora
+codegen-350m o5_barlow_twins frozen_ln
+codegen-350m o5_barlow_twins frozen_interior
+
+# === Mamba-130m (SSM, 24 layers): 4 objectives x 5 conditions = 20 runs ===
+mamba-130m o1_causal_lm standard
+mamba-130m o1_causal_lm uniform_lr
+mamba-130m o1_causal_lm lora
+mamba-130m o1_causal_lm frozen_ln
+mamba-130m o1_causal_lm frozen_interior
+mamba-130m o3_causal_span standard
+mamba-130m o3_causal_span uniform_lr
+mamba-130m o3_causal_span lora
+mamba-130m o3_causal_span frozen_ln
+mamba-130m o3_causal_span frozen_interior
+mamba-130m o4_simcse standard
+mamba-130m o4_simcse uniform_lr
+mamba-130m o4_simcse lora
+mamba-130m o4_simcse frozen_ln
+mamba-130m o4_simcse frozen_interior
+mamba-130m o5_barlow_twins standard
+mamba-130m o5_barlow_twins uniform_lr
+mamba-130m o5_barlow_twins lora
+mamba-130m o5_barlow_twins frozen_ln
+mamba-130m o5_barlow_twins frozen_interior
+
+# === RWKV-4-169m (RNN, 12 layers): 4 objectives x 5 conditions = 20 runs ===
+rwkv-169m o1_causal_lm standard
+rwkv-169m o1_causal_lm uniform_lr
+rwkv-169m o1_causal_lm lora
+rwkv-169m o1_causal_lm frozen_ln
+rwkv-169m o1_causal_lm frozen_interior
+rwkv-169m o3_causal_span standard
+rwkv-169m o3_causal_span uniform_lr
+rwkv-169m o3_causal_span lora
+rwkv-169m o3_causal_span frozen_ln
+rwkv-169m o3_causal_span frozen_interior
+rwkv-169m o4_simcse standard
+rwkv-169m o4_simcse uniform_lr
+rwkv-169m o4_simcse lora
+rwkv-169m o4_simcse frozen_ln
+rwkv-169m o4_simcse frozen_interior
+rwkv-169m o5_barlow_twins standard
+rwkv-169m o5_barlow_twins uniform_lr
+rwkv-169m o5_barlow_twins lora
+rwkv-169m o5_barlow_twins frozen_ln
+rwkv-169m o5_barlow_twins frozen_interior

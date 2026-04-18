@@ -1,0 +1,231 @@
+{
+  "model": "roberta-base",
+  "timestamp": "2026-04-05T18:05:18.761352",
+  "seed": 42,
+  "n_batches": 2000,
+  "n_samples": 64000,
+  "metrics": {
+    "o1_mlm": {
+      "cosine_768": 0.0,
+      "cosine_128": 0.0,
+      "cosine_32": 0.0,
+      "pearson_correlation": 0.0,
+      "fisher_rep_cosine": 0.0,
+      "gradient_procrustes": 0.0
+    },
+    "o3_span_denoise": {
+      "cosine_768": 0.008179008960723877,
+      "cosine_128": 0.0074266791343688965,
+      "cosine_32": 0.009342551231384277,
+      "pearson_correlation": 0.009594380855560303,
+      "fisher_rep_cosine": 0.0022629499435424805,
+      "gradient_procrustes": 1.2898152961201947
+    },
+    "o4_simcse": {
+      "cosine_768": 1.0448979288339615,
+      "cosine_128": 1.07982786744833,
+      "cosine_32": 0.9172572121024132,
+      "pearson_correlation": 1.0567022077739239,
+      "fisher_rep_cosine": 0.9379554092884064,
+      "gradient_procrustes": 1.3619771010196333
+    },
+    "o5_barlow_twins": {
+      "cosine_768": 0.9996052866918035,
+      "cosine_128": 0.9983221918810159,
+      "cosine_32": 0.9957564566284418,
+      "pearson_correlation": 0.9997094890568405,
+      "fisher_rep_cosine": 0.09602153301239014,
+      "gradient_procrustes": 1.3510112640494476
+    }
+  },
+  "split_half": {
+    "o1_mlm": {
+      "half_1": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      },
+      "half_2": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      }
+    },
+    "o3_span_denoise": {
+      "half_1": {
+        "cosine_768": 0.010084211826324463,
+        "cosine_128": 0.008821845054626465,
+        "cosine_32": 0.011239826679229736,
+        "pearson_correlation": 0.011813163757324219,
+        "fisher_rep_cosine": 0.0022838711738586426,
+        "gradient_procrustes": 1.260691233097632
+      },
+      "half_2": {
+        "cosine_768": 0.011867046356201172,
+        "cosine_128": 0.010548710823059082,
+        "cosine_32": 0.015721440315246582,
+        "pearson_correlation": 0.01394730806350708,
+        "fisher_rep_cosine": 0.0024175047874450684,
+        "gradient_procrustes": 1.2617986246473678
+      }
+    },
+    "o4_simcse": {
+      "half_1": {
+        "cosine_768": 1.0457183867692947,
+        "cosine_128": 1.0795652642846107,
+        "cosine_32": 0.9219220280647278,
+        "pearson_correlation": 1.0573938488960266,
+        "fisher_rep_cosine": 0.9405593201518059,
+        "gradient_procrustes": 1.3476612808103994
+      },
+      "half_2": {
+        "cosine_768": 1.044000219553709,
+        "cosine_128": 1.0798891186714172,
+        "cosine_32": 0.9126505255699158,
+        "pearson_correlation": 1.0558719635009766,
+        "fisher_rep_cosine": 0.9353635907173157,
+        "gradient_procrustes": 1.3485214136300478
+      }
+    },
+    "o5_barlow_twins": {
+      "half_1": {
+        "cosine_768": 0.9998885326131131,
+        "cosine_128": 0.9998884206579532,
+        "cosine_32": 0.9910975769162178,
+        "pearson_correlation": 1.00005426863936,
+        "fisher_rep_cosine": 0.09632682800292969,
+        "gradient_procrustes": 1.3304785245608697
+      },
+      "half_2": {
+        "cosine_768": 0.9992945574922487,
+        "cosine_128": 0.9966597072780132,
+        "cosine_32": 1.000531235942617,
+        "pearson_correlation": 0.9993341378867626,
+        "fisher_rep_cosine": 0.09666204452514648,
+        "gradient_procrustes": 1.3311079856411143
+      }
+    }
+  },
+  "rank_ordering": {
+    "cosine_768": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "cosine_128": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "cosine_32": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o4_simcse",
+      "o5_barlow_twins"
+    ],
+    "pearson_correlation": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "fisher_rep_cosine": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ],
+    "gradient_procrustes": [
+      "o1_mlm",
+      "o3_span_denoise",
+      "o5_barlow_twins",
+      "o4_simcse"
+    ]
+  },
+  "split_half_rank_ordering": {
+    "half_1": {
+      "cosine_768": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_128": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_32": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o4_simcse",
+        "o5_barlow_twins"
+      ],
+      "pearson_correlation": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "fisher_rep_cosine": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ]
+    },
+    "half_2": {
+      "cosine_768": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_128": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "cosine_32": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o4_simcse",
+        "o5_barlow_twins"
+      ],
+      "pearson_correlation": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "fisher_rep_cosine": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_mlm",
+        "o3_span_denoise",
+        "o5_barlow_twins",
+        "o4_simcse"
+      ]
+    }
+  }
+}

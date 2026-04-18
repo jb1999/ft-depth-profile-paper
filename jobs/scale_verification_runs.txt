@@ -1,0 +1,44 @@
+# Scale verification runs — 14 runs total.
+# Standard training: CausalLM + SimCSE at 6 scale points (OPT and Pythia families).
+# Equal-step: CausalLM only at 1.3B/1.4B (full fine-tuning with gradient accumulation).
+# LoRA used at 2.7B+ due to 24GB VRAM limit (rank-8, same targets as primary runs).
+#
+# Format: MODEL OBJECTIVE CONDITION
+#
+# Flags for each run class:
+#
+# Standard 1.3B/1.4B (full FT):
+#   --dtype bf16 --gradient_checkpointing --batch_size 8 --epochs 1
+#
+# Equal-step 1.3B/1.4B:
+#   --dtype bf16 --gradient_checkpointing --batch_size 8
+#   --gradient_accumulation_steps 4 --max_steps 15625 --epochs 1
+#
+# Standard 2.7B/2.8B/6.7B/6.9B (LoRA):
+#   --dtype bf16 --gradient_checkpointing --batch_size 8 --epochs 1
+
+# === OPT-1.3B (sequential-block decoder, 24 layers): 3 runs ===
+opt-1.3b o1_causal_lm standard
+opt-1.3b o4_simcse standard
+opt-1.3b o1_causal_lm equal_step
+
+# === Pythia-1.4B (parallel-block decoder, 24 layers): 3 runs ===
+pythia-1.4b o1_causal_lm standard
+pythia-1.4b o4_simcse standard
+pythia-1.4b o1_causal_lm equal_step
+
+# === OPT-2.7B (sequential-block decoder, 32 layers): 2 runs (LoRA) ===
+opt-2.7b o1_causal_lm lora
+opt-2.7b o4_simcse lora
+
+# === Pythia-2.8B (parallel-block decoder, 32 layers): 2 runs (LoRA) ===
+pythia-2.8b o1_causal_lm lora
+pythia-2.8b o4_simcse lora
+
+# === OPT-6.7B (sequential-block decoder, 32 layers): 2 runs (LoRA) ===
+opt-6.7b o1_causal_lm lora
+opt-6.7b o4_simcse lora
+
+# === Pythia-6.9B (parallel-block decoder, 32 layers): 2 runs (LoRA) ===
+pythia-6.9b o1_causal_lm lora
+pythia-6.9b o4_simcse lora

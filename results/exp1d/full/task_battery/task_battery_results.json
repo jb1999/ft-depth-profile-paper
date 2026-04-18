@@ -1,0 +1,2330 @@
+{
+  "layer_0": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.827384860584518,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6095238095238096,
+        "mean_sim_gap": 0.004598075435275123,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 3.016443268659962,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.988,
+        "mean_margin": 0.009567453861236572,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.00400668203830719,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.53,
+        "mean_margin": 0.0025818416848778724,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.957150965915396,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6476190476190476,
+        "mean_sim_gap": 0.005297990072341193,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.92,
+        "mean_log_ratio": 3.134667805982799,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.010561912178993224,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.0039716423749923705,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.002193427249789238,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9666666666666667,
+        "mean_log_ratio": 5.704820013791788,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6571428571428571,
+        "mean_sim_gap": 0.00769829409463065,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.9556972015769944,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.994,
+        "mean_margin": 0.009604130148887634,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.4,
+        "mean_margin": -0.015261512517929078,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.53,
+        "mean_margin": 0.0024007461443543436,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9966666666666667,
+        "mean_log_ratio": 6.231358857176802,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.44761904761904764,
+        "mean_sim_gap": -0.002676542599995931,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.959472997907446,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.88,
+        "mean_margin": 0.010610969424247742,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.412,
+        "mean_margin": -0.006880310893058777,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.001976187840104103,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.827382639890296,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0020007593291146413,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.988465833611536,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.978,
+        "mean_margin": 0.009231101989746094,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.004143491744995117,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0023044198974967005,
+        "n": 500
+      }
+    }
+  },
+  "layer_1": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.790474582790715,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6285714285714286,
+        "mean_sim_gap": 0.003960369314466204,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.88,
+        "mean_log_ratio": 2.958132522169146,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.994,
+        "mean_margin": 0.01020434069633484,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.544,
+        "mean_margin": -0.003896899580955505,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.0024540418311953544,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.786900598371363,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6190476190476191,
+        "mean_sim_gap": 0.0024316742306663875,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 3.006184312119757,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.996,
+        "mean_margin": 0.009833929538726806,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.003671063780784607,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.00223624387383461,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.631242375252805,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5428571428571428,
+        "mean_sim_gap": -1.6920907156808037e-05,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 3.0276643895175868,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.946,
+        "mean_margin": 0.00944140088558197,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.566,
+        "mean_margin": -0.008852216601371764,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.0025021653920412066,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9433333333333334,
+        "mean_log_ratio": 5.636279759472252,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.47619047619047616,
+        "mean_sim_gap": -0.0025643371400379,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 3.015706803933643,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.998,
+        "mean_margin": 0.010626996397972106,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.412,
+        "mean_margin": -0.005568179726600647,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.528,
+        "mean_margin": 0.0029149289429187776,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.807119656255935,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6095238095238096,
+        "mean_sim_gap": 0.0024496947016034807,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9927520840468453,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.972,
+        "mean_margin": 0.009120198845863342,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0037681922912597655,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0022694344446063043,
+        "n": 500
+      }
+    }
+  },
+  "layer_2": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.819666313911469,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.580952380952381,
+        "mean_sim_gap": 0.002277469067346482,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 3.003092792127824,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.992,
+        "mean_margin": 0.00966703474521637,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.508,
+        "mean_margin": -0.004165287852287292,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0023027840703725815,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.797474984703501,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.580952380952381,
+        "mean_sim_gap": 0.002555219332377116,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.9612993834448234,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.992,
+        "mean_margin": 0.008380206823349,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.448,
+        "mean_margin": -0.003949066519737244,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0020529580265283586,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.755263954496082,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.4857142857142857,
+        "mean_sim_gap": -0.0025658545039948964,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.887454911240372,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.926,
+        "mean_margin": 0.008025833964347839,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.406,
+        "mean_margin": -0.0034396755695343018,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.526,
+        "mean_margin": 0.002305201232433319,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9733333333333334,
+        "mean_log_ratio": 5.9233130336035735,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5238095238095238,
+        "mean_sim_gap": -0.00047854241870698476,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.861371064232751,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.996,
+        "mean_margin": 0.012079068064689636,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.47,
+        "mean_margin": -0.001216647982597351,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.0015102667808532715,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.827268823747852,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002387334051586333,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9882975828523026,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.972,
+        "mean_margin": 0.00890538239479065,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0031915090084075927,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0022944304272532463,
+        "n": 500
+      }
+    }
+  },
+  "layer_3": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.640490953558679,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5142857142857142,
+        "mean_sim_gap": -0.0012133110137212844,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.87,
+        "mean_log_ratio": 2.779718660418,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.948,
+        "mean_margin": 0.00837142252922058,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.448,
+        "mean_margin": -0.00401678204536438,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0020684487260878084,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.95,
+        "mean_log_ratio": 5.708716219828636,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0016086056118919737,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.86,
+        "mean_log_ratio": 2.6862621387854477,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.968,
+        "mean_margin": 0.00802902615070343,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.478,
+        "mean_margin": -0.006908691883087158,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": 0.0025031244195997714,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.675326764272933,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.41904761904761906,
+        "mean_sim_gap": -0.0049294795308794295,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.92,
+        "mean_log_ratio": 2.686936892891394,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.892,
+        "mean_margin": 0.014026362657546997,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.542,
+        "mean_margin": -0.004349390625953674,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.524,
+        "mean_margin": 0.0032925883531570435,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.8933333333333333,
+        "mean_log_ratio": 4.794416160712082,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.44761904761904764,
+        "mean_sim_gap": 0.0005330693154107956,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.87,
+        "mean_log_ratio": 2.735600240621989,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.494,
+        "mean_margin": 0.010328140616416931,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.494,
+        "mean_margin": 0.0018438324928283692,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.0025854474008083343,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.8325910505037735,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002204573154449463,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.992696292199308,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.972,
+        "mean_margin": 0.008999142050743102,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.003005060791969299,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229835107550025,
+        "n": 500
+      }
+    }
+  },
+  "layer_4": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9433333333333334,
+        "mean_log_ratio": 5.127845758272853,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.18095238095238095,
+        "mean_sim_gap": -0.007216536431085495,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.3723450301179456,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.988,
+        "mean_margin": 0.007988486289978027,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.416,
+        "mean_margin": -0.009911260724067688,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.508,
+        "mean_margin": 0.0017254950702190399,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.94,
+        "mean_log_ratio": 5.618622186687205,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5619047619047619,
+        "mean_sim_gap": -9.619565237136114e-05,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.88,
+        "mean_log_ratio": 2.7962180842773923,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.996,
+        "mean_margin": 0.008184509873390198,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.508,
+        "mean_margin": -0.004101725816726684,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": 0.0022110313028097153,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.775181215879664,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.47619047619047616,
+        "mean_sim_gap": -0.0019696031297956195,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.7911550920855657,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.998,
+        "mean_margin": 0.010998483419418335,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.524,
+        "mean_margin": -0.0027555497884750365,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.0022104577273130417,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9433333333333334,
+        "mean_log_ratio": 5.3969397950092635,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.41904761904761906,
+        "mean_sim_gap": -0.002786245800199963,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.815376177362698,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.978,
+        "mean_margin": 0.009386054277420043,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.5,
+        "mean_margin": -0.004663445234298706,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.001985866382718086,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.868212774544277,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002045110861460368,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.999203707686371,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.98,
+        "mean_margin": 0.008988109707832337,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.0029088976383209227,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.002330378394573927,
+        "n": 500
+      }
+    }
+  },
+  "layer_5": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9533333333333334,
+        "mean_log_ratio": 5.952010506763483,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.45714285714285713,
+        "mean_sim_gap": -0.0014729880151294528,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.81,
+        "mean_log_ratio": 2.199675023091792,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.996,
+        "mean_margin": 0.007261733770370484,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.47,
+        "mean_margin": -0.0042695456743240354,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.528,
+        "mean_margin": 0.0017446983456611634,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.95,
+        "mean_log_ratio": 5.647947040878821,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.580952380952381,
+        "mean_sim_gap": 0.0009992894672212146,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.8,
+        "mean_log_ratio": 2.4841554361759135,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.95,
+        "mean_margin": 0.007369935512542725,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.0037750147581100462,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0021525742411613465,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9066666666666666,
+        "mean_log_ratio": 4.793152979773316,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0003296216328938802,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.87,
+        "mean_log_ratio": 2.812951206553527,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.852,
+        "mean_margin": 0.0097615807056427,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.44,
+        "mean_margin": -0.004664060354232788,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.002160787761211395,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9366666666666666,
+        "mean_log_ratio": 5.852401969396373,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6095238095238096,
+        "mean_sim_gap": 0.0022809959593273347,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.85,
+        "mean_log_ratio": 2.38534328462559,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.998,
+        "mean_margin": 0.010901058077812194,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.474,
+        "mean_margin": -0.0025045578479766847,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.532,
+        "mean_margin": 0.0019122087359428406,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.836150176306997,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.0018751178468976702,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9979015307886976,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.988,
+        "mean_margin": 0.008970894694328308,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.0033861000537872316,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.002302295662462711,
+        "n": 500
+      }
+    }
+  },
+  "layer_6": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.523645483947402,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5714285714285714,
+        "mean_sim_gap": 0.004663687092917306,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.78,
+        "mean_log_ratio": 2.311775443635489,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.902,
+        "mean_margin": 0.00779768967628479,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.006182766795158386,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0020176013633608817,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 6.008949629600562,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5619047619047619,
+        "mean_sim_gap": 0.0006213750158037459,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.85,
+        "mean_log_ratio": 2.5400165820163987,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.88,
+        "mean_margin": 0.007899777173995972,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.002858113408088684,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0023136559426784513,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.649386054302833,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0034600712004162018,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.795490273862095,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.942,
+        "mean_margin": 0.008339785695075989,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.004454175591468811,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0023163014352321626,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.676207139986015,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5523809523809524,
+        "mean_sim_gap": 0.0005599339803059896,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 3.056880540661346,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.956,
+        "mean_margin": 0.009266523838043213,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.007424869179725647,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.504,
+        "mean_margin": 0.0021664535216987134,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.843367372138767,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.00196809484845116,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 3.0085267795508996,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009046784520149231,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.003367391586303711,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0022824307307600976,
+        "n": 500
+      }
+    }
+  },
+  "layer_7": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9733333333333334,
+        "mean_log_ratio": 3.5551655845713745,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6761904761904762,
+        "mean_sim_gap": 0.007214170978182838,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.87,
+        "mean_log_ratio": 2.7272761856797008,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.884,
+        "mean_margin": 0.009114787578582764,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.448,
+        "mean_margin": -0.00042726826667785646,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.512,
+        "mean_margin": 0.001999757617712021,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.7505595069926825,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.580952380952381,
+        "mean_sim_gap": 0.0005805685406639463,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.86,
+        "mean_log_ratio": 2.754352497950783,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.732,
+        "mean_margin": 0.008597504258155822,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0035080803632736206,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.0024404657930135725,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.554923544719224,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0016320376169113885,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.94,
+        "mean_log_ratio": 2.95630765379394,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.854,
+        "mean_margin": 0.008201476454734803,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.516,
+        "mean_margin": -0.007270653605461121,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": 0.002621914975345135,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.968430242076706,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5428571428571428,
+        "mean_sim_gap": 0.0009707201094854446,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.95173756858412,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.99,
+        "mean_margin": 0.008222172737121582,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.57,
+        "mean_margin": -0.003271909713745117,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.518,
+        "mean_margin": 0.001666986472904682,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.80840977769588,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002172516641162691,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.994608266206514,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.988,
+        "mean_margin": 0.009099201798439026,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.0036251271963119508,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.524,
+        "mean_margin": 0.0022518284022808076,
+        "n": 500
+      }
+    }
+  },
+  "layer_8": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 4.8314484614268425,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6666666666666666,
+        "mean_sim_gap": 0.0062819509279160276,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.7624437016127725,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.632,
+        "mean_margin": 0.009133673787117004,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0006097056865692139,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.002744656354188919,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.603084588937655,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5428571428571428,
+        "mean_sim_gap": -0.0006079577264331636,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.81,
+        "mean_log_ratio": 2.056629930955384,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.878,
+        "mean_margin": 0.007844927549362182,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.005745620369911194,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.524,
+        "mean_margin": 0.002453469268977642,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9733333333333334,
+        "mean_log_ratio": 6.075032092818348,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5619047619047619,
+        "mean_sim_gap": -0.0011213274229140509,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.8962423880750032,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.988,
+        "mean_margin": 0.00906499433517456,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.498,
+        "mean_margin": -0.006885994911193847,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.0017019641958177089,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.677456806488394,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6095238095238096,
+        "mean_sim_gap": 0.0036690274874369303,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 3.0320645862194864,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.992,
+        "mean_margin": 0.009728705167770385,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.498,
+        "mean_margin": -0.0046175457239151,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.508,
+        "mean_margin": 0.0008097725808620453,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.804703298196379,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.0022092086928231377,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.996159416620982,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.008994516611099243,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.003631571412086487,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.0022800310254096983,
+        "n": 500
+      }
+    }
+  },
+  "layer_9": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.824671853770072,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6666666666666666,
+        "mean_sim_gap": 0.006354683353787377,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.842130235139371,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.906,
+        "mean_margin": 0.011949769496917725,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.614,
+        "mean_margin": 0.004870418310165405,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.508,
+        "mean_margin": 0.002070811465382576,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9566666666666667,
+        "mean_log_ratio": 5.6691149423102525,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5619047619047619,
+        "mean_sim_gap": 0.0015168910934811547,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.66,
+        "mean_log_ratio": 1.4524627445294407,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.734,
+        "mean_margin": 0.0049273804426193234,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.005247816801071167,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.0023188874274492266,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.98,
+        "mean_log_ratio": 6.324345726916598,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5714285714285714,
+        "mean_sim_gap": 0.001320219039916992,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 2.9466337603406645,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.964,
+        "mean_margin": 0.009788064479827881,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.468,
+        "mean_margin": -0.0047232195138931276,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0019491739384829999,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.73811726599894,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.580952380952381,
+        "mean_sim_gap": 0.003836992241087414,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 3.1199395795448144,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.878,
+        "mean_margin": 0.012533438324928283,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.564,
+        "mean_margin": -0.0008790383338928223,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.508,
+        "mean_margin": -0.0001076236478984356,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.8042925772518315,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002298556055341448,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.98099751734558,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009136284351348877,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.003820408821105957,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.522,
+        "mean_margin": 0.0022907996587455274,
+        "n": 500
+      }
+    }
+  },
+  "layer_10": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.88087350576163,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6476190476190476,
+        "mean_sim_gap": 0.0047127854256402875,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 3.080988402275173,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.978,
+        "mean_margin": 0.013452877759933472,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.526,
+        "mean_margin": -0.0007933443784713745,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0020149751752614976,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.730524868765377,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5523809523809524,
+        "mean_sim_gap": 0.0006760682378496442,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.79,
+        "mean_log_ratio": 1.6536017227308142,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.904,
+        "mean_margin": 0.005237810373306275,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.504,
+        "mean_margin": -0.0049120841026306155,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": 0.002320552993565798,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9533333333333334,
+        "mean_log_ratio": 5.498128495089503,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6761904761904762,
+        "mean_sim_gap": 0.008308609894343785,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.87,
+        "mean_log_ratio": 3.0239291731390336,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.972,
+        "mean_margin": 0.011182401180267334,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.498,
+        "mean_margin": -0.000952222466468811,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.514,
+        "mean_margin": 0.002407506674528122,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.794541241586679,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6095238095238096,
+        "mean_sim_gap": 0.0018703863734290714,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.969150975970058,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.99,
+        "mean_margin": 0.009220362544059753,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.004199249744415283,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.512,
+        "mean_margin": 0.0002920660190284252,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.817879917946372,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002124924319131034,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.9755125071423816,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009105247020721435,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0035668182373046874,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0023229164816439152,
+        "n": 500
+      }
+    }
+  },
+  "layer_11": {
+    "baseline": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.846616018139365,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.002031268392290388,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.91,
+        "mean_log_ratio": 2.9966930198097,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009109646320343017,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.00351242733001709,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.00229060297831893,
+        "n": 500
+      }
+    },
+    "leace_negation": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.693415923190473,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6666666666666666,
+        "mean_sim_gap": 0.005513303052811396,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.89,
+        "mean_log_ratio": 3.028996499155804,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.928,
+        "mean_margin": 0.012295873999595643,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.486,
+        "mean_margin": -0.0004371607303619385,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.512,
+        "mean_margin": 0.0024818883575499057,
+        "n": 500
+      }
+    },
+    "leace_sentiment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9733333333333334,
+        "mean_log_ratio": 6.297096104198108,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5523809523809524,
+        "mean_sim_gap": 0.00024272033146449496,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.77,
+        "mean_log_ratio": 1.980520208432237,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.874,
+        "mean_margin": 0.004396219849586487,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.004792538285255432,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": 0.0022269733361899853,
+        "n": 500
+      }
+    },
+    "leace_entailment": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.886602575165921,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.7238095238095238,
+        "mean_sim_gap": 0.011986849421546573,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.9922090868135784,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.992,
+        "mean_margin": 0.014629928708076476,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0006256219148635864,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0023555539846420287,
+        "n": 500
+      }
+    },
+    "leace_readability": {
+      "negation_scope_mlm": {
+        "accuracy": 0.9633333333333334,
+        "mean_log_ratio": 5.795954491456522,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.6,
+        "mean_sim_gap": 0.0033574819564819334,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 3.056067224299448,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009787495732307434,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.003776466608047485,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.516,
+        "mean_margin": -0.0001521615833044052,
+        "n": 500
+      }
+    },
+    "random_0": {
+      "negation_scope_mlm": {
+        "accuracy": 0.96,
+        "mean_log_ratio": 5.819683176351075,
+        "n": 300
+      },
+      "polarity_nli": {
+        "accuracy": 0.5904761904761905,
+        "mean_sim_gap": 0.0019783508209955123,
+        "n": 105
+      },
+      "sentiment_word_mlm": {
+        "accuracy": 0.9,
+        "mean_log_ratio": 2.9942842386691186,
+        "n": 100
+      },
+      "sentiment_similarity": {
+        "accuracy": 0.986,
+        "mean_margin": 0.009117261409759521,
+        "n": 500
+      },
+      "nli_ranking": {
+        "accuracy": 0.534,
+        "mean_margin": -0.0034968289136886595,
+        "n": 500
+      },
+      "readability_similarity": {
+        "accuracy": 0.52,
+        "mean_margin": 0.0022950677052140235,
+        "n": 500
+      }
+    }
+  }
+}

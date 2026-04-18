@@ -1,0 +1,25 @@
+# Multi-seed variance runs: seeds 1 and 2 under the standard optimizer condition.
+# Used for three-seed validation on BERT-base and Pythia-160m (reported in Appendix "Metric Robustness").
+# Format: MODEL OBJECTIVE CONDITION SEED
+# 2 models x 4 objectives x 2 seeds = 16 runs. (Seed 42 is already in main_runs_{encoder,decoder}.txt.)
+# Run with FT_EPOCHS=1.
+
+# === BERT-base (4 objectives, no NSP): seeds 1, 2 ===
+bert-base o1_mlm standard 1
+bert-base o1_mlm standard 2
+bert-base o3_span_denoise standard 1
+bert-base o3_span_denoise standard 2
+bert-base o4_simcse standard 1
+bert-base o4_simcse standard 2
+bert-base o5_barlow_twins standard 1
+bert-base o5_barlow_twins standard 2
+
+# === Pythia-160m (4 objectives): seeds 1, 2 ===
+pythia-160m o1_causal_lm standard 1
+pythia-160m o1_causal_lm standard 2
+pythia-160m o3_causal_span standard 1
+pythia-160m o3_causal_span standard 2
+pythia-160m o4_simcse standard 1
+pythia-160m o4_simcse standard 2
+pythia-160m o5_barlow_twins standard 1
+pythia-160m o5_barlow_twins standard 2

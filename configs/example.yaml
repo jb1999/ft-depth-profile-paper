@@ -1,0 +1,13 @@
+# Experiment 1B: Fine-tuning locality gradient
+# BERT-Base, standard condition (baseline)
+experiment: "1b"
+model_name: "bert-base"
+objective: "o1_mlm"
+optimizer_condition: "standard"
+device: "cuda"
+seed: 42
+batch_size: 32
+num_epochs: 3
+learning_rate: 2.0e-5
+max_seq_length: 128
+n_probe_samples: 1000

@@ -1,0 +1,64 @@
+{
+  "readability": {
+    "layer_0": {
+      "rank": 1,
+      "probe_before": 0.6629166666666667,
+      "probe_after": 0.4404166666666667
+    },
+    "layer_1": {
+      "rank": 1,
+      "probe_before": 0.6791666666666667,
+      "probe_after": 0.4091666666666667
+    },
+    "layer_2": {
+      "rank": 1,
+      "probe_before": 0.6829166666666666,
+      "probe_after": 0.41
+    },
+    "layer_3": {
+      "rank": 1,
+      "probe_before": 0.6820833333333334,
+      "probe_after": 0.4083333333333333
+    },
+    "layer_4": {
+      "rank": 1,
+      "probe_before": 0.675,
+      "probe_after": 0.3954166666666667
+    },
+    "layer_5": {
+      "rank": 1,
+      "probe_before": 0.6783333333333333,
+      "probe_after": 0.39708333333333334
+    },
+    "layer_6": {
+      "rank": 1,
+      "probe_before": 0.6891666666666667,
+      "probe_after": 0.4245833333333333
+    },
+    "layer_7": {
+      "rank": 1,
+      "probe_before": 0.6775,
+      "probe_after": 0.4320833333333333
+    },
+    "layer_8": {
+      "rank": 1,
+      "probe_before": 0.6883333333333334,
+      "probe_after": 0.39958333333333335
+    },
+    "layer_9": {
+      "rank": 1,
+      "probe_before": 0.6995833333333333,
+      "probe_after": 0.3879166666666667
+    },
+    "layer_10": {
+      "rank": 1,
+      "probe_before": 0.6791666666666667,
+      "probe_after": 0.38458333333333333
+    },
+    "layer_11": {
+      "rank": 1,
+      "probe_before": 0.6795833333333333,
+      "probe_after": 0.4
+    }
+  }
+}

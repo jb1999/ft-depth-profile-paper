@@ -1,0 +1,2334 @@
+[
+  {
+    "entailment_pair": "A man is riding a red motorcycle with a small child sitting in front of him. A man rides his motorcycle with a child.",
+    "contradiction_pair": "A man is riding a red motorcycle with a small child sitting in front of him. A man rides his car with his son."
+  },
+  {
+    "entailment_pair": "In a martial arts demonstration a man with two swords faces a woman with a Chinese spear. The woman is with a Chinese spear.",
+    "contradiction_pair": "In a martial arts demonstration a man with two swords faces a woman with a Chinese spear. The woman is watching the man with a Japanese spear."
+  },
+  {
+    "entailment_pair": "A woman wearing a green shirt stands on the railroad tracks. The woman is wearing a green shirt.",
+    "contradiction_pair": "A woman wearing a green shirt stands on the railroad tracks. The woman is not standing on the railroad tracks."
+  },
+  {
+    "entailment_pair": "Men playing a game in the park. Some men are playing a game.",
+    "contradiction_pair": "Men playing a game in the park. Some women are playing a game."
+  },
+  {
+    "entailment_pair": "A football player wearing a number ten jersey is catching a football with both hands. A sports player is catching a football.",
+    "contradiction_pair": "A football player wearing a number ten jersey is catching a football with both hands. A sports player is catching a baseball."
+  },
+  {
+    "entailment_pair": "Some kids wearing white and red are playing soccer. Children are wearing their white and red clothes",
+    "contradiction_pair": "Some kids wearing white and red are playing soccer. Children are wearing their black uniform"
+  },
+  {
+    "entailment_pair": "Three people trudge through the snow wearing snowshoes and using walking sticks. Three people are in snow",
+    "contradiction_pair": "Three people trudge through the snow wearing snowshoes and using walking sticks. Six people are in mud"
+  },
+  {
+    "entailment_pair": "An older man and woman sitting on a cement bench with frowns on their faces. The man and woman are frowning.",
+    "contradiction_pair": "An older man and woman sitting on a cement bench with frowns on their faces. The man and woman are smiling."
+  },
+  {
+    "entailment_pair": "A group of young adults come together to perform song complete with drums and a guitar. A group of young adults is  performing.",
+    "contradiction_pair": "A group of young adults come together to perform song complete with drums and a guitar. A band is on stage performing without any instruments."
+  },
+  {
+    "entailment_pair": "A person dressed in a blue coat is standing in on a busy sidewalk, studying painting of a street scene. A person is studying a painting of a street scene.",
+    "contradiction_pair": "A person dressed in a blue coat is standing in on a busy sidewalk, studying painting of a street scene. A person is studying a painting of a mountain scene."
+  },
+  {
+    "entailment_pair": "A young toddler wearing pink sandals is walking on hopscotch numbers. A young kid wears sandals and walks on hopscotch numbers.",
+    "contradiction_pair": "A young toddler wearing pink sandals is walking on hopscotch numbers. A young girl wears shoes and walks on hopscotch numbers."
+  },
+  {
+    "entailment_pair": "A wolf moves over the snow. The wolf is moving.",
+    "contradiction_pair": "A wolf moves over the snow. The wolf is stationary."
+  },
+  {
+    "entailment_pair": "A young man on rollerskates, in white shorts, part of a crowd watching a black man in a red shirt. A man is watching another man in a crowd.",
+    "contradiction_pair": "A young man on rollerskates, in white shorts, part of a crowd watching a black man in a red shirt. The young man is on a skate board."
+  },
+  {
+    "entailment_pair": "A man is jumping off the grass while holding onto a giant white balloon. The man leapt while holding his balloon.",
+    "contradiction_pair": "A man is jumping off the grass while holding onto a giant white balloon. The man slept while holding his balloon."
+  },
+  {
+    "entailment_pair": "Two men, one with large chaps and one with short pants are standing in a rodeo ring while some men look on from outside the ring. Two men are standing in a rodeo ring",
+    "contradiction_pair": "Two men, one with large chaps and one with short pants are standing in a rodeo ring while some men look on from outside the ring. Two men are sitting in a rodeo ring"
+  },
+  {
+    "entailment_pair": "Two women in a whirlpool with towels on the heads laughing. The women had towels on their head.",
+    "contradiction_pair": "Two women in a whirlpool with towels on the heads laughing. There was only one woman in the whirlpool."
+  },
+  {
+    "entailment_pair": "hockey match with two guys fighting The hockey game frustrations boiled over into a fight.",
+    "contradiction_pair": "hockey match with two guys fighting The hockey game is drawing to a close and the frustrations didn't boil over into a fight."
+  },
+  {
+    "entailment_pair": "Two men in safety hats and masks sorting through soiled rags at a factory. Two men in safety hats and masks are sorting through soiled rags at a factory.",
+    "contradiction_pair": "Two men in safety hats and masks sorting through soiled rags at a factory. Two men without safety hats or masks are sorting through soiled rags at a factory."
+  },
+  {
+    "entailment_pair": "Two men are standing outdoors on a sunny day holding pieces of a new item, possibly a small grill, while one of the men studies the assembly instructions. Two men are standing in the sun.",
+    "contradiction_pair": "Two men are standing outdoors on a sunny day holding pieces of a new item, possibly a small grill, while one of the men studies the assembly instructions. Two men are standing in the rain."
+  },
+  {
+    "entailment_pair": "A woman in blue jeans and a navy shirt bends over to attach a video camera to a deck. The woman is preparing to shoot a video.",
+    "contradiction_pair": "A woman in blue jeans and a navy shirt bends over to attach a video camera to a deck. A man attaches a video camera to a deck."
+  },
+  {
+    "entailment_pair": "A woman in blue jeans and a navy shirt bends over to attach a video camera to a deck. A woman attaches a video camera to a deck.",
+    "contradiction_pair": "A woman in blue jeans and a navy shirt bends over to attach a video camera to a deck. A man attaches a video camera to a deck."
+  },
+  {
+    "entailment_pair": "A man in a black shirt plays the guitar surrounded by drinks. The man is playing the guitar",
+    "contradiction_pair": "A man in a black shirt plays the guitar surrounded by drinks. No one is playing the guitar."
+  },
+  {
+    "entailment_pair": "A man in a black shirt plays the guitar surrounded by drinks. The man is skilled at playing",
+    "contradiction_pair": "A man in a black shirt plays the guitar surrounded by drinks. No one is playing the guitar."
+  },
+  {
+    "entailment_pair": "A shaven head young man wears headphones and works with a mixing board. The man is wearing headphones.",
+    "contradiction_pair": "A shaven head young man wears headphones and works with a mixing board. The man is wearing a hat."
+  },
+  {
+    "entailment_pair": "The girl with the blue jean shorts on is playing with the two boys. The girl is playing with the two boys.",
+    "contradiction_pair": "The girl with the blue jean shorts on is playing with the two boys. The girls is wearing pants."
+  },
+  {
+    "entailment_pair": "A woman in a black dress, stands alone, looking out to a city. A woman in black near a city.",
+    "contradiction_pair": "A woman in a black dress, stands alone, looking out to a city. A woman in a black swimsuit stands alone at the beach."
+  },
+  {
+    "entailment_pair": "A man jumping in the sand along the shore while holding something in his hand. The man is jumping at the beach along the shore.",
+    "contradiction_pair": "A man jumping in the sand along the shore while holding something in his hand. The man is at the beach fishing for fishes."
+  },
+  {
+    "entailment_pair": "A competition with a large crowd watching. The crowd are watching the competition.",
+    "contradiction_pair": "A competition with a large crowd watching. Nobody is watching the competition."
+  },
+  {
+    "entailment_pair": "Physically challenged men in wheelchairs engaging in a sporting event. A man in a wheelchair at an event.",
+    "contradiction_pair": "Physically challenged men in wheelchairs engaging in a sporting event. A man shops for groceries."
+  },
+  {
+    "entailment_pair": "A clown is wearing a yellow sequin jacket and holding a trumpet as people pass by in the background. A clown is by a crowd.",
+    "contradiction_pair": "A clown is wearing a yellow sequin jacket and holding a trumpet as people pass by in the background. A singer is outdoors performing for a crowd"
+  },
+  {
+    "entailment_pair": "Two small children eat ice cream while sitting on a bench. The two, small children are eating ice cream. ",
+    "contradiction_pair": "Two small children eat ice cream while sitting on a bench. The children are walking around the park."
+  },
+  {
+    "entailment_pair": "A girl is riding on a pony with a little girl and a woman standing beside the pony. A girl is riding a pony.",
+    "contradiction_pair": "A girl is riding on a pony with a little girl and a woman standing beside the pony. A girl is riding a camel."
+  },
+  {
+    "entailment_pair": "A musician in a black hat is playing a keyboard. A musician plays a keyboard.",
+    "contradiction_pair": "A musician in a black hat is playing a keyboard. A musician plays a violin in a dark club."
+  },
+  {
+    "entailment_pair": "War protesters on curb, with pink umbrellas spelling out IMPEACH. The war protesters were calling for impeachment.",
+    "contradiction_pair": "War protesters on curb, with pink umbrellas spelling out IMPEACH. The protesters were holding bananas."
+  },
+  {
+    "entailment_pair": "two people waiting on the corner. Two people are waiting at a corner.",
+    "contradiction_pair": "two people waiting on the corner. Two people are waiting in the middle of the street."
+  },
+  {
+    "entailment_pair": "A boy wearing shorts, crocs, and a white shirt plays with a yo-yo while another boy looks at his yo-yo in the background. The boy is playing with a yo-yo.",
+    "contradiction_pair": "A boy wearing shorts, crocs, and a white shirt plays with a yo-yo while another boy looks at his yo-yo in the background. A girl is playing with a yo-yo."
+  },
+  {
+    "entailment_pair": "A guy sitting on a stool in a light tan shirt and darker tan shorts with glasses around his neck working on a project. The man in tan is working.",
+    "contradiction_pair": "A guy sitting on a stool in a light tan shirt and darker tan shorts with glasses around his neck working on a project. The man is not working."
+  },
+  {
+    "entailment_pair": "A woman in a trench coat walks down the street. A woman in a trench coat walks down the street.",
+    "contradiction_pair": "A woman in a trench coat walks down the street. A woman in a black coat runs in high heels"
+  },
+  {
+    "entailment_pair": "A man in a blue jacket is looking up at something. The man is in his jacket.",
+    "contradiction_pair": "A man in a blue jacket is looking up at something. The man is not in his jacket."
+  },
+  {
+    "entailment_pair": "A boat with red, white and blue sails docking at a pier. The boat has red, white, and blue sails. ",
+    "contradiction_pair": "A boat with red, white and blue sails docking at a pier. The boat was setting out to sea."
+  },
+  {
+    "entailment_pair": "The big white cow is decorated with a red ball of yarn. The cow is decorated.",
+    "contradiction_pair": "The big white cow is decorated with a red ball of yarn. The cow is wearing blue denim."
+  },
+  {
+    "entailment_pair": "A couple and two other women are sitting on a couch during a nighttime social event. Four people are at a social event.",
+    "contradiction_pair": "A couple and two other women are sitting on a couch during a nighttime social event. Four people are at a church service."
+  },
+  {
+    "entailment_pair": "A band is playing in a concert. A band playing music outdoors.",
+    "contradiction_pair": "A band is playing in a concert. A rock band watching an outdoor concert."
+  },
+  {
+    "entailment_pair": "Three men draping a rope across a road. Men draped a rope across the road to hang up the sign",
+    "contradiction_pair": "Three men draping a rope across a road. The women put rope across the road to hang up the sign."
+  },
+  {
+    "entailment_pair": "A bicycle is parked in front of a shop that has a large orange sign. A bike is outside of the shop.",
+    "contradiction_pair": "A bicycle is parked in front of a shop that has a large orange sign. A car is chained to the bike rack outside of the shop."
+  },
+  {
+    "entailment_pair": "A young couple playfully playing in the subway. A young couple are playing in the subway.",
+    "contradiction_pair": "A young couple playfully playing in the subway. Two people are riding a bus."
+  },
+  {
+    "entailment_pair": "A young couple playfully playing in the subway. A young couple are playing in the subway.",
+    "contradiction_pair": "A young couple playfully playing in the subway. A young couple are playing in the driveway."
+  },
+  {
+    "entailment_pair": "People are in a kitchen, two of them are sitting at the kitchen table. People in a kitchen, with two seated at a piece of furniture.",
+    "contradiction_pair": "People are in a kitchen, two of them are sitting at the kitchen table. People in a kitchen, with five seated at a piece of furniture."
+  },
+  {
+    "entailment_pair": "Many army men in a line holding guns in green suits walking down a concrete road with a big building in the background. Army men walk down a road in green attire.",
+    "contradiction_pair": "Many army men in a line holding guns in green suits walking down a concrete road with a big building in the background. Army men march down a road in black uniforms for a parade."
+  },
+  {
+    "entailment_pair": "A man in a suit with a wineglass in his hand is speaking to a group of people at a party. A man speaks to people at a party holding a wineglass.",
+    "contradiction_pair": "A man in a suit with a wineglass in his hand is speaking to a group of people at a party. A man speaks to people at a party holding a beer."
+  },
+  {
+    "entailment_pair": "A shaggy black and white dog is running on the grass. A black and white dog  runs on the grass.",
+    "contradiction_pair": "A shaggy black and white dog is running on the grass. An orange dog  runs on the grass. talking loud"
+  },
+  {
+    "entailment_pair": "A person is about to roll the bowling ball attempting to hit bowling pins. Someone is bowling and trying to do well.",
+    "contradiction_pair": "A person is about to roll the bowling ball attempting to hit bowling pins. Someone is pitching a baseball."
+  },
+  {
+    "entailment_pair": "A man in a plaid suit and clown makeup plays guitar, while a man in a brown shirt head bangs and a woman plays bass in the background. The three musicians are making music.",
+    "contradiction_pair": "A man in a plaid suit and clown makeup plays guitar, while a man in a brown shirt head bangs and a woman plays bass in the background. The seven musicians are preparing for a live performance later that evening."
+  },
+  {
+    "entailment_pair": "A woman in a blue coat walks along a sidewalk, in front of a subway sign. A woman walks along a sidewalk.",
+    "contradiction_pair": "A woman in a blue coat walks along a sidewalk, in front of a subway sign. A man walks along a sidewalk."
+  },
+  {
+    "entailment_pair": "The woman in the red jacket looks as if she was buying something from the open air vendor. The woman is wearing a jacket.",
+    "contradiction_pair": "The woman in the red jacket looks as if she was buying something from the open air vendor. The man is wearing a dress."
+  },
+  {
+    "entailment_pair": "a group of people sitting on the ground on the sidewalk A group of people are sitting.",
+    "contradiction_pair": "a group of people sitting on the ground on the sidewalk People are sitting on the beach."
+  },
+  {
+    "entailment_pair": "A woman in a blue shirt is laughing with a woman in a black shirt outside, as people are sitting and standing all around them. Two women talk with each other in public.",
+    "contradiction_pair": "A woman in a blue shirt is laughing with a woman in a black shirt outside, as people are sitting and standing all around them. Two women tell each other jokes at home in private."
+  },
+  {
+    "entailment_pair": "A fluffy, white dog running in the snow. A white dog is running.",
+    "contradiction_pair": "A fluffy, white dog running in the snow. A white dog is walking."
+  },
+  {
+    "entailment_pair": "A dog climbs down a black ramp A dog is on a ramp",
+    "contradiction_pair": "A dog climbs down a black ramp A cat is on a ramp"
+  },
+  {
+    "entailment_pair": "Three people are staring at a small painting. Three people looking at painting.",
+    "contradiction_pair": "Three people are staring at a small painting. Three people are ignoring painting."
+  },
+  {
+    "entailment_pair": "A surgeon and surgical staff operating on a patient. A surgeon is performing a surgery on a patient",
+    "contradiction_pair": "A surgeon and surgical staff operating on a patient. The patient did not need to have surgery."
+  },
+  {
+    "entailment_pair": "A small Japanese woman is standing on the corner. A woman standing near the street.",
+    "contradiction_pair": "A small Japanese woman is standing on the corner. A woman stands in the middle of the street."
+  },
+  {
+    "entailment_pair": "A skier falls down a hill. A skier falls down.",
+    "contradiction_pair": "A skier falls down a hill. A skier falls down the stairs."
+  },
+  {
+    "entailment_pair": "A woman selling bamboo sticks or brooms talking to two men on a loading dock. A woman is selling bamboo sticks.",
+    "contradiction_pair": "A woman selling bamboo sticks or brooms talking to two men on a loading dock. A woman is selling vegetable sticks."
+  },
+  {
+    "entailment_pair": "A snowboarder prepares to go over a ramp. A snowboarder waits to run a course.",
+    "contradiction_pair": "A snowboarder prepares to go over a ramp. A woman with a snowboard runs a course."
+  },
+  {
+    "entailment_pair": "A woman with teddy bear earmuffs is using a wand to make a giant bubble. The woman is making something.",
+    "contradiction_pair": "A woman with teddy bear earmuffs is using a wand to make a giant bubble. The woman is piercing a giant bubble."
+  },
+  {
+    "entailment_pair": "Four people smile and hold golden plates behind their heads. Four people held plates.",
+    "contradiction_pair": "Four people smile and hold golden plates behind their heads. Three people dropped plates."
+  },
+  {
+    "entailment_pair": "An old man licks an ice cream cone. The old man is eating ice cream.",
+    "contradiction_pair": "An old man licks an ice cream cone. The young man eats salad."
+  },
+  {
+    "entailment_pair": "Person hanging upside down from poles Someone is hanging upside down.",
+    "contradiction_pair": "Person hanging upside down from poles Someone is hanging right side up."
+  },
+  {
+    "entailment_pair": "A man in a black and yellow wetsuit is surfing. The man is surfing",
+    "contradiction_pair": "A man in a black and yellow wetsuit is surfing. The man is trying to win a bowling competition."
+  },
+  {
+    "entailment_pair": "Two people smiling while sledding down a snow covered path lined with pine trees. The people are sledding.",
+    "contradiction_pair": "Two people smiling while sledding down a snow covered path lined with pine trees. The people are snowboarding."
+  },
+  {
+    "entailment_pair": "one woman holding flowers and two men on a bench A woman is holding flowers while two men are on a bench.",
+    "contradiction_pair": "one woman holding flowers and two men on a bench A woman is holding flowers while two kids are on a bench."
+  },
+  {
+    "entailment_pair": "A group of several teenage boys walking along the roadside with a garbage bag. boys are walking along the roadside",
+    "contradiction_pair": "A group of several teenage boys walking along the roadside with a garbage bag. boys are running along the roadside"
+  },
+  {
+    "entailment_pair": "A boy on a skateboard grinding down a handrail. A skateboarder is grinding their way down.",
+    "contradiction_pair": "A boy on a skateboard grinding down a handrail. A skateboarder is grinding their way up a handrail."
+  },
+  {
+    "entailment_pair": "A crowd of people standing at an Asian gathering. People are at an Asian gathering.",
+    "contradiction_pair": "A crowd of people standing at an Asian gathering. People are at a German gathering."
+  },
+  {
+    "entailment_pair": "A young boy in a t-shirt, sweats and a red hat, skateboarding in a skateboard arena, with an audience on the side and blue skies above. A boy skates at a skateboard arena.",
+    "contradiction_pair": "A young boy in a t-shirt, sweats and a red hat, skateboarding in a skateboard arena, with an audience on the side and blue skies above. A boy skates at a snowboard arena."
+  },
+  {
+    "entailment_pair": "A person sitting on tan bench and man in green shirt standing on black and gray floor. A men is on a black and gray floor.",
+    "contradiction_pair": "A person sitting on tan bench and man in green shirt standing on black and gray floor. Two women are in a retro diner."
+  },
+  {
+    "entailment_pair": "A sailor directs a group of people while they are on a boat. There are people on the boat.",
+    "contradiction_pair": "A sailor directs a group of people while they are on a boat. There are no sailors on the boat."
+  },
+  {
+    "entailment_pair": "A man in a gladiator costume plays on his phone. A man plays with his phone.",
+    "contradiction_pair": "A man in a gladiator costume plays on his phone. A man plays with his dog."
+  },
+  {
+    "entailment_pair": "A man and woman are apparantly laughing. The couple laugh together.",
+    "contradiction_pair": "A man and woman are apparantly laughing. The couple are screaming at each other."
+  },
+  {
+    "entailment_pair": "A little boy wearing goggles on top of his head, walks through a deep water puddle with long pants on. A boy is walking through a puddle.",
+    "contradiction_pair": "A little boy wearing goggles on top of his head, walks through a deep water puddle with long pants on. A boy is dry."
+  },
+  {
+    "entailment_pair": "Some Caucasian athletes are relaxing on a field. There are athletes on the field.",
+    "contradiction_pair": "Some Caucasian athletes are relaxing on a field. There are no Caucasian athletes."
+  },
+  {
+    "entailment_pair": "A man with a can walks past a painting of a construction scene. A man walks past a painting",
+    "contradiction_pair": "A man with a can walks past a painting of a construction scene. A piece of food."
+  },
+  {
+    "entailment_pair": "A little boy jumping off of a dock into a lake. A little boy jumps into a lake.",
+    "contradiction_pair": "A little boy jumping off of a dock into a lake. A little boy jumps into a volcano."
+  },
+  {
+    "entailment_pair": "Three people singing together. A trio trying out for a performance.",
+    "contradiction_pair": "Three people singing together. A trio trying out for a ballet competition."
+  },
+  {
+    "entailment_pair": "A crowd standing around and hugging a bride. People are near the bride.",
+    "contradiction_pair": "A crowd standing around and hugging a bride. The crowd is sitting down."
+  },
+  {
+    "entailment_pair": "A man in drag with his face painted rides by on a bicycle. A man is riding a bicycle.",
+    "contradiction_pair": "A man in drag with his face painted rides by on a bicycle. A woman is riding a bicycle."
+  },
+  {
+    "entailment_pair": "Time-lapse of a female toddler playing in a living room. A toddler is playing in a living room.",
+    "contradiction_pair": "Time-lapse of a female toddler playing in a living room. A toddler is sleeping."
+  },
+  {
+    "entailment_pair": "A smiling woman carries two baskets full of produce on a bamboo pole. A woman is carrying produce.",
+    "contradiction_pair": "A smiling woman carries two baskets full of produce on a bamboo pole. A woman is carrying cement."
+  },
+  {
+    "entailment_pair": "Group of people watching men in baseball uniforms play baseball. People were playing baseball.",
+    "contradiction_pair": "Group of people watching men in baseball uniforms play baseball. Two teams were playing football."
+  },
+  {
+    "entailment_pair": "Two women wearing green shirts are getting off a tour bus. The matching women are getting off the bus.",
+    "contradiction_pair": "Two women wearing green shirts are getting off a tour bus. The women are sitting on the bus."
+  },
+  {
+    "entailment_pair": "Two women wearing green shirts are getting off a tour bus. The matching women are getting off the bus.",
+    "contradiction_pair": "Two women wearing green shirts are getting off a tour bus. Women are wearing black shirts."
+  },
+  {
+    "entailment_pair": "A man in a black shirt and white shorts is standing with his foot on a chair at a table set up with a table tennis net and a paddle in the background. the man is next to a table.",
+    "contradiction_pair": "A man in a black shirt and white shorts is standing with his foot on a chair at a table set up with a table tennis net and a paddle in the background. the man is a soccer player on the field."
+  },
+  {
+    "entailment_pair": "Group of children, three boys, one girl making faces toward camera. Kids are clowning while facing the camera.",
+    "contradiction_pair": "Group of children, three boys, one girl making faces toward camera. Kids are fighting while facing the camera."
+  },
+  {
+    "entailment_pair": "A man and two small children together in a pool. A man is playing with  two children in a pool.",
+    "contradiction_pair": "A man and two small children together in a pool. A man is playing with  three children in a pool."
+  },
+  {
+    "entailment_pair": "Construction workers chat with one another beside a cement filled hole. Construction workers talk beside a cement filled hole.",
+    "contradiction_pair": "Construction workers chat with one another beside a cement filled hole. Construction workers stay silent beside a wall."
+  },
+  {
+    "entailment_pair": "A band consisting of two males and a female perform on stage in front of a giant red heart. A band is performing on in front of a giant red heart.",
+    "contradiction_pair": "A band consisting of two males and a female perform on stage in front of a giant red heart. A band is not performing."
+  },
+  {
+    "entailment_pair": "Looks like a traveler going places in his toyota. A traveler is going places.",
+    "contradiction_pair": "Looks like a traveler going places in his toyota. A traveler isn't going anywhere."
+  },
+  {
+    "entailment_pair": "Two men are carrying on a conversation on a sidewalk. Two men are talking on the sidewalk.",
+    "contradiction_pair": "Two men are carrying on a conversation on a sidewalk. A woman is talking on the sidewalk."
+  },
+  {
+    "entailment_pair": "A tree surgeon hard at work in a basket that is sometimes called a cherry picker. the worker is a tree surgeon",
+    "contradiction_pair": "A tree surgeon hard at work in a basket that is sometimes called a cherry picker. the worker is a medical surgeon"
+  },
+  {
+    "entailment_pair": "A boy pushing a miniature car on a lawn. A boy pushes a miniature car on a lawn.",
+    "contradiction_pair": "A boy pushing a miniature car on a lawn. A girl pushes a miniature car on a lawn."
+  },
+  {
+    "entailment_pair": "A small brown dog is playing with a fuzzy slipper. The dog is interacting with the fuzzy slipper",
+    "contradiction_pair": "A small brown dog is playing with a fuzzy slipper. The dog is ignoring the fuzzy slipper"
+  },
+  {
+    "entailment_pair": "little boy looking through a telescope on playground equipment with the sun glaring off the pole his hand is on. A young boy is looking at the sun through a telescope.",
+    "contradiction_pair": "little boy looking through a telescope on playground equipment with the sun glaring off the pole his hand is on. A young boy is looking at the moon through a telescope."
+  },
+  {
+    "entailment_pair": "A little boy jumping off a diving board in the pool to his father. A boy jumps of the kiddie diving board to his awaiting father.",
+    "contradiction_pair": "A little boy jumping off a diving board in the pool to his father. A boy jumps of the kiddie diving board to his mother."
+  },
+  {
+    "entailment_pair": "Two men in cowboy hats wrangling a bull at a rodeo. The cowboys are wrangling.",
+    "contradiction_pair": "Two men in cowboy hats wrangling a bull at a rodeo. The cowboys are courting a lady at a church."
+  },
+  {
+    "entailment_pair": "Youths dance together in a dark room with a British flag prominently displayed on the wall. Some youth dance together in a dark room.",
+    "contradiction_pair": "Youths dance together in a dark room with a British flag prominently displayed on the wall. Black youth dance together in a bright room."
+  },
+  {
+    "entailment_pair": "Men build castle-like sculptures out of dark sand by the shore. The men are building sculptures.",
+    "contradiction_pair": "Men build castle-like sculptures out of dark sand by the shore. The men are sleeping."
+  },
+  {
+    "entailment_pair": "The rugby players are competing for the ball with onlookers nearby. The players are competing for the ball.",
+    "contradiction_pair": "The rugby players are competing for the ball with onlookers nearby. There are no onlookers nearby."
+  },
+  {
+    "entailment_pair": "Three people stand with fishing poles on the rocks near the water. The people are standing with fishing poles.",
+    "contradiction_pair": "Three people stand with fishing poles on the rocks near the water. The people are sitting with fishing poles."
+  },
+  {
+    "entailment_pair": "The construction worker is drilling into the street near a street with active traffic. the worker is near active traffic.",
+    "contradiction_pair": "The construction worker is drilling into the street near a street with active traffic. the worker is drilling into the sidewalk."
+  },
+  {
+    "entailment_pair": "A man alone on a gravely beach. A man is without company.",
+    "contradiction_pair": "A man alone on a gravely beach. A man is trying to make his friends laugh."
+  },
+  {
+    "entailment_pair": "Women security officers standing in a group with sunglasses on. Women security officers standing in a group.",
+    "contradiction_pair": "Women security officers standing in a group with sunglasses on. Women security officers standing separately"
+  },
+  {
+    "entailment_pair": "A man is wheeling a gurney full of medical supplies. A guy is pushing a table full of medical materials.",
+    "contradiction_pair": "A man is wheeling a gurney full of medical supplies. A guy is pushing a table full of construction  materials."
+  },
+  {
+    "entailment_pair": "A girl goes down a red slide. The girl is playing in the slide.",
+    "contradiction_pair": "A girl goes down a red slide. The boy is playing n the slide."
+  },
+  {
+    "entailment_pair": "The old man has a long white beard and a yellow and black hat. The man with the long white beard is wearing a hat.",
+    "contradiction_pair": "The old man has a long white beard and a yellow and black hat. The old man doesn't have a hat."
+  },
+  {
+    "entailment_pair": "A man reading a newspaper on a wooden outdoor bench. A man is sitting outdoors on a bench reading a newspaper.",
+    "contradiction_pair": "A man reading a newspaper on a wooden outdoor bench. A man is sitting, reading a newspaper, on a folding chair."
+  },
+  {
+    "entailment_pair": "The baby wearing the blue shirt is crying. The baby is crying in a blue shirt.",
+    "contradiction_pair": "The baby wearing the blue shirt is crying. The baby is crying in a yellow shirt."
+  },
+  {
+    "entailment_pair": "Men dressed up for some sort of event with huge smiles on their faces. The men might be smiling because they are happy.",
+    "contradiction_pair": "Men dressed up for some sort of event with huge smiles on their faces. The men are smirking because they are happy."
+  },
+  {
+    "entailment_pair": "A white male in a purple shirt and black life vest is wave boarding and splashing lots of water around him. The male is splashing lots of water around him.",
+    "contradiction_pair": "A white male in a purple shirt and black life vest is wave boarding and splashing lots of water around him. The male is not splashing lots of water"
+  },
+  {
+    "entailment_pair": "A white male in a purple shirt and black life vest is wave boarding and splashing lots of water around him. The male is splashing lots of water",
+    "contradiction_pair": "A white male in a purple shirt and black life vest is wave boarding and splashing lots of water around him. The male is not splashing lots of water"
+  },
+  {
+    "entailment_pair": "A man standing and holding a blue snowboard. The man is standing.",
+    "contradiction_pair": "A man standing and holding a blue snowboard. The man is sitting."
+  },
+  {
+    "entailment_pair": "Group of Asian boys wait for meat to cook over barbecue. The boys are cooking.",
+    "contradiction_pair": "Group of Asian boys wait for meat to cook over barbecue. The boys are not cooking."
+  },
+  {
+    "entailment_pair": "two beautiful women stand next to a fountain which is giving off a light mist. Two women stand by a fountain.",
+    "contradiction_pair": "two beautiful women stand next to a fountain which is giving off a light mist. Two men stand by a fountain."
+  },
+  {
+    "entailment_pair": "A man is walking on a downed tree that is partially submerged in water. the man is walking on a tree.",
+    "contradiction_pair": "A man is walking on a downed tree that is partially submerged in water. The man doesn't touch the tree in the water."
+  },
+  {
+    "entailment_pair": "A dog in the forest. A dog is in the forest.",
+    "contradiction_pair": "A dog in the forest. There are no dogs in the forest."
+  },
+  {
+    "entailment_pair": "On mass transit a woman with a black purse has fallen asleep in a shared seat. The woman  falls asleep in a shared seat on the transit.",
+    "contradiction_pair": "On mass transit a woman with a black purse has fallen asleep in a shared seat. The mass transit takes off without the woman."
+  },
+  {
+    "entailment_pair": "Two Black men are hoeing what seems to be a rough patch of dirt. The two men are hoeing dirt.",
+    "contradiction_pair": "Two Black men are hoeing what seems to be a rough patch of dirt. The two men are hoeing a soft patch of dirt."
+  },
+  {
+    "entailment_pair": "Person standing upon a log in the forest. A person is in the woods.",
+    "contradiction_pair": "Person standing upon a log in the forest. A man stands on a fallen tree on the beach."
+  },
+  {
+    "entailment_pair": "Asian man wearing a white shirt and gray pants standing with a microphone near a loudspeaker. The shirt is white",
+    "contradiction_pair": "Asian man wearing a white shirt and gray pants standing with a microphone near a loudspeaker. The shirt is black"
+  },
+  {
+    "entailment_pair": "A rice field near some old buildings. There is a rice field near some old buildings.",
+    "contradiction_pair": "A rice field near some old buildings. There are no rice fields."
+  },
+  {
+    "entailment_pair": "A boy scout troop stands at attention while two uniformed men hold flowers in front of a flag. Two uniformed men hold flowers in front of a flag while a boy scout troop stands at attention.",
+    "contradiction_pair": "A boy scout troop stands at attention while two uniformed men hold flowers in front of a flag. Three women, out of uniform, hold rifles in front of a vase containing the remains of Jim Morrison while the Girl Scouts slouch lazily and smoke marijuana."
+  },
+  {
+    "entailment_pair": "A view of a straight road with a woman jogging along the side. A female is participating in a physical activity.",
+    "contradiction_pair": "A view of a straight road with a woman jogging along the side. A female is walking slowly."
+  },
+  {
+    "entailment_pair": "A woman sitting in a laundromat looking at the camera. A woman is sitting in a laundromat.",
+    "contradiction_pair": "A woman sitting in a laundromat looking at the camera. A woman is jumping on appliances for the camera."
+  },
+  {
+    "entailment_pair": "The woman is holding the girls hand near a bush. The woman and child are close to each other.",
+    "contradiction_pair": "The woman is holding the girls hand near a bush. The woman and child are at the grocery store."
+  },
+  {
+    "entailment_pair": "Multiple people on a city street building a memorial out of wooden plaques. There are people on a street watching as a memorial is erected.",
+    "contradiction_pair": "Multiple people on a city street building a memorial out of wooden plaques. There are people on a country street watching as someone speaking."
+  },
+  {
+    "entailment_pair": "Nadal celebrating, wearing a green headband Nadal is wearing a headband",
+    "contradiction_pair": "Nadal celebrating, wearing a green headband Nadal is wearing only a red cap"
+  },
+  {
+    "entailment_pair": "a young boy wearing an orange helmet riding a scooter The boy is riding a scooter.",
+    "contradiction_pair": "a young boy wearing an orange helmet riding a scooter The boy is riding a skateboard."
+  },
+  {
+    "entailment_pair": "Five figures standing backlit on a stage in front of a red curtain as if they just finished performing or they are about to start. A group of people on stage.",
+    "contradiction_pair": "Five figures standing backlit on a stage in front of a red curtain as if they just finished performing or they are about to start. A group of pole vaulters get ready to compete."
+  },
+  {
+    "entailment_pair": "Two little boys holding apples near the street. The boys are holding apples.",
+    "contradiction_pair": "Two little boys holding apples near the street. The girls hold oranges."
+  },
+  {
+    "entailment_pair": "A parade float has a white elephant on it. The parade float has a white elephant.",
+    "contradiction_pair": "A parade float has a white elephant on it. The parade float has a black elephant."
+  },
+  {
+    "entailment_pair": "A smiling woman talks on a cellphone. The woman is talking on the phone.",
+    "contradiction_pair": "A smiling woman talks on a cellphone. The woman ignores the call and puts the phone down."
+  },
+  {
+    "entailment_pair": "A biker in a white helmet is riding on top of some sand by a fence. Bill is riding his bike on sand.",
+    "contradiction_pair": "A biker in a white helmet is riding on top of some sand by a fence. Bill is riding his bike on glass."
+  },
+  {
+    "entailment_pair": "A person in blue with the word \"FRANCE\" on her back is shooting a bow and arrow to the left. An archer fires a bow with an arrow.",
+    "contradiction_pair": "A person in blue with the word \"FRANCE\" on her back is shooting a bow and arrow to the left. An archer fires a gun."
+  },
+  {
+    "entailment_pair": "The white dog with black spots is catching a red Frisbee. The dog is playing fetch.",
+    "contradiction_pair": "The white dog with black spots is catching a red Frisbee. The dog is eating at the park."
+  },
+  {
+    "entailment_pair": "A man in a wetsuit is throwing a toddler up in the air and is ready to catch him. A man is throwing a toddler.",
+    "contradiction_pair": "A man in a wetsuit is throwing a toddler up in the air and is ready to catch him. A man is playing with a kitty."
+  },
+  {
+    "entailment_pair": "A skateboarder makes a jump while someone films it. The skateboarder jumps.",
+    "contradiction_pair": "A skateboarder makes a jump while someone films it. The skateboarder fell at the jump."
+  },
+  {
+    "entailment_pair": "Little boy takes photos outside. A boy takes photos outside.",
+    "contradiction_pair": "Little boy takes photos outside. A girl takes photos outside."
+  },
+  {
+    "entailment_pair": "A man on inline skates does a trick on a cracked concrete ramp. The man is skating on inline skates.",
+    "contradiction_pair": "A man on inline skates does a trick on a cracked concrete ramp. The concrete ramp does not have any cracks."
+  },
+  {
+    "entailment_pair": "A man is crouched down on a skateboard and is being pulled along in the water. the man is on a skateboard.",
+    "contradiction_pair": "A man is crouched down on a skateboard and is being pulled along in the water. the man is at the beach"
+  },
+  {
+    "entailment_pair": "A man is crouched down on a skateboard and is being pulled along in the water. the man is on a skateboard.",
+    "contradiction_pair": "A man is crouched down on a skateboard and is being pulled along in the water. the man on a snowboard"
+  },
+  {
+    "entailment_pair": "Two people on red motorcycle riding with a group of motorcyclist. Two people on motorcycle riding with a group of motorcyclist.",
+    "contradiction_pair": "Two people on red motorcycle riding with a group of motorcyclist. Two men on red bicycle riding with a group of motorcyclist."
+  },
+  {
+    "entailment_pair": "A little boy in a red jacket plays on a jungle gym. The boy plays on the jungle gym during recess.",
+    "contradiction_pair": "A little boy in a red jacket plays on a jungle gym. The girl is jumping rope during recess."
+  },
+  {
+    "entailment_pair": "A pair of people parasailing on a sunny day. Two people are parasailing.",
+    "contradiction_pair": "A pair of people parasailing on a sunny day. Two people are parasailing on a stormy lake."
+  },
+  {
+    "entailment_pair": "A woman using a whisk to blend the liquid contents in a measuring cup. The woman is blending liquids in a measuring cup.",
+    "contradiction_pair": "A woman using a whisk to blend the liquid contents in a measuring cup. The woman is blending  solids in a measuring cup."
+  },
+  {
+    "entailment_pair": "A woman using a whisk to blend the liquid contents in a measuring cup. A woman is blending liquid.",
+    "contradiction_pair": "A woman using a whisk to blend the liquid contents in a measuring cup. The woman is blending  solids in a measuring cup."
+  },
+  {
+    "entailment_pair": "The girl is wearing a white shirt with pink skirt, and she is standing in front of a house. The girl is outside of a house.",
+    "contradiction_pair": "The girl is wearing a white shirt with pink skirt, and she is standing in front of a house. The girl is outside of her university."
+  },
+  {
+    "entailment_pair": "A woman who is fixing her computer while showing her daughter what it is doing. The woman lets her daughter watch as she fixes her computer.",
+    "contradiction_pair": "A woman who is fixing her computer while showing her daughter what it is doing. The woman's son shows his mom how to fix her computer."
+  },
+  {
+    "entailment_pair": "People watching two women wearing red and black dancing at a tavern. Two woman are dancing.",
+    "contradiction_pair": "People watching two women wearing red and black dancing at a tavern. Two woman are drunk and fighting."
+  },
+  {
+    "entailment_pair": "A snowboarder performs a jump on the clean, white snow. a snowboarder performs in the snow",
+    "contradiction_pair": "A snowboarder performs a jump on the clean, white snow. a snowboarder with a burton snowboard is sitting on the snow"
+  },
+  {
+    "entailment_pair": "Many people busily working, watching a presentation, or talking to each other. There were many people working.",
+    "contradiction_pair": "Many people busily working, watching a presentation, or talking to each other. Many people were watching tv."
+  },
+  {
+    "entailment_pair": "A boy in a white shirt walks in the ocean. A boy going to get wet in the ocean.",
+    "contradiction_pair": "A boy in a white shirt walks in the ocean. A boy going to relax in the lake."
+  },
+  {
+    "entailment_pair": "A man grips onto his walking stick as he hikes the rough terrain. A man grips onto his walking stick while hiking.",
+    "contradiction_pair": "A man grips onto his walking stick as he hikes the rough terrain. A man grips onto his backpack as he hikes the mountain."
+  },
+  {
+    "entailment_pair": "A man in white shirt and jeans leans over with locked legs to paint the top of a building overlooking a gated yard. The man is in a white shirt",
+    "contradiction_pair": "A man in white shirt and jeans leans over with locked legs to paint the top of a building overlooking a gated yard. The girl is in a blue shirt"
+  },
+  {
+    "entailment_pair": "Girl outside holding a pink flower that matches her top and smiling. A pink clothed girl is holding a pink flower",
+    "contradiction_pair": "Girl outside holding a pink flower that matches her top and smiling. A pink clothed girl is holding a green flower"
+  },
+  {
+    "entailment_pair": "Little boy in a red Radio Flyer Town and Country wagon. A wagon has a boy in it.",
+    "contradiction_pair": "Little boy in a red Radio Flyer Town and Country wagon. A wagon has very green paint."
+  },
+  {
+    "entailment_pair": "A couple of people in white sit in a subway car going through a bright orange station. The people might be going to work.",
+    "contradiction_pair": "A couple of people in white sit in a subway car going through a bright orange station. The people are going into a subway station."
+  },
+  {
+    "entailment_pair": "A smiling man with long hair and a beard is standing outside, wearing a teal jumpsuit, a hat, and protective ear-gear. A man with long hair and a beard is standing outside.",
+    "contradiction_pair": "A smiling man with long hair and a beard is standing outside, wearing a teal jumpsuit, a hat, and protective ear-gear. A woman with long hair is standing outside waiting for her friend to arrive so they can go to dinner."
+  },
+  {
+    "entailment_pair": "A blond-haired child squeezes paint onto a spinning wheel. A child squeezing",
+    "contradiction_pair": "A blond-haired child squeezes paint onto a spinning wheel. A great person sleeping"
+  },
+  {
+    "entailment_pair": "A man walks down the sidewalk in his baseball cap with a bag that reads, \"Earth in the Balance\". The man in the baseball hat is carrying a bag.",
+    "contradiction_pair": "A man walks down the sidewalk in his baseball cap with a bag that reads, \"Earth in the Balance\". The man in the baseball hat is carrying nothing."
+  },
+  {
+    "entailment_pair": "Two teams of boys playing soccer and one boy is up in the air with the ball behind him. A boy has teammates on the field with him at a soccer game.",
+    "contradiction_pair": "Two teams of boys playing soccer and one boy is up in the air with the ball behind him. A boy kicks the ball away from opponents at a basketball game."
+  },
+  {
+    "entailment_pair": "The man and the woman are sitting at a table in a food court. The man and woman are in their seats.",
+    "contradiction_pair": "The man and the woman are sitting at a table in a food court. The man and woman running a race."
+  },
+  {
+    "entailment_pair": "A young man demonstrating his prowess in the martial arts for his girlfriend as she sits on a concrete wall that is part of a general seating area. His girlfriend is shown his moves.",
+    "contradiction_pair": "A young man demonstrating his prowess in the martial arts for his girlfriend as she sits on a concrete wall that is part of a general seating area. His girlfriend is not present to view his moves."
+  },
+  {
+    "entailment_pair": "A dog plays on the beach. A dog plays on sand.",
+    "contradiction_pair": "A dog plays on the beach. A dog plays in the park."
+  },
+  {
+    "entailment_pair": "The little girl wearing blue jeans and a pink shirt is practicing hopping for the camera. A young girl is hopping in front of the camera.",
+    "contradiction_pair": "The little girl wearing blue jeans and a pink shirt is practicing hopping for the camera. The teenage boy stands idly in front of the camera."
+  },
+  {
+    "entailment_pair": "A group of laughing people on a red couch. Some people laugh on the couch.",
+    "contradiction_pair": "A group of laughing people on a red couch. A group of people are arguing on the couch."
+  },
+  {
+    "entailment_pair": "A Girl with long brown hair standing outside. A girl has long  brown hair.",
+    "contradiction_pair": "A Girl with long brown hair standing outside. A girl has short brown hair."
+  },
+  {
+    "entailment_pair": "a man and woman cook in a kitchen painted red. The people are cooking.",
+    "contradiction_pair": "a man and woman cook in a kitchen painted red. The people are cooking outside."
+  },
+  {
+    "entailment_pair": "Three children are playing in sand near to the beach. The children are in sand.",
+    "contradiction_pair": "Three children are playing in sand near to the beach. The brothers are in sand."
+  },
+  {
+    "entailment_pair": "Mixed crowd playing a board game. A group of different people is playing a board game.",
+    "contradiction_pair": "Mixed crowd playing a board game. No one in the crowd is playing a board game."
+  },
+  {
+    "entailment_pair": "A gut wearing a plaid shirt with a mustache selling fish at a market. The man is selling seafood.",
+    "contradiction_pair": "A gut wearing a plaid shirt with a mustache selling fish at a market. The man is selling apples."
+  },
+  {
+    "entailment_pair": "A man in a black shirt and blue jeans crawls on a table. A man wearing a black shirt.",
+    "contradiction_pair": "A man in a black shirt and blue jeans crawls on a table. A man wearing a blue t-shirt."
+  },
+  {
+    "entailment_pair": "Two baseball players with black caps and red uniforms are playing baseball. The two baseball players are playing baseball",
+    "contradiction_pair": "Two baseball players with black caps and red uniforms are playing baseball. The two baseball players are playing basketball"
+  },
+  {
+    "entailment_pair": "Three young girls are having fun, jumping and playing on the sidewalk. The girls are playing on the sidewalk.",
+    "contradiction_pair": "Three young girls are having fun, jumping and playing on the sidewalk. The girls are playing on the bed."
+  },
+  {
+    "entailment_pair": "A young child dressed in a yellow plaid shirt and a blue hat, sits and stares out at the water. The child is staring at the water.",
+    "contradiction_pair": "A young child dressed in a yellow plaid shirt and a blue hat, sits and stares out at the water. The adult is swimming in the water."
+  },
+  {
+    "entailment_pair": "Two men having an intense discussion over drinks. Two men discuss something intense.",
+    "contradiction_pair": "Two men having an intense discussion over drinks. Two men are silent."
+  },
+  {
+    "entailment_pair": "Two men dressed in white shirts button down shirts, white hats, with blue scarves tied around their necks Two men are wearing blue scarves.",
+    "contradiction_pair": "Two men dressed in white shirts button down shirts, white hats, with blue scarves tied around their necks The two men aren't wearing scarves."
+  },
+  {
+    "entailment_pair": "A kerchief-wearing man is sweeping debris at an event. The event created a mess.",
+    "contradiction_pair": "A kerchief-wearing man is sweeping debris at an event. The event is tomorrow."
+  },
+  {
+    "entailment_pair": "A man talking to a family unit holding some sort of probing device as they look on and smile to be polite. A man talking to a group while holding some sort of probing device as they look on and smile to be polite.",
+    "contradiction_pair": "A man talking to a family unit holding some sort of probing device as they look on and smile to be polite. A man talking to a single person while holding some sort of probing device as they look on and smile to be polite."
+  },
+  {
+    "entailment_pair": "An old man with a red scarf reading a newspaper on the subway. The man is wearing a scarf on the subway.",
+    "contradiction_pair": "An old man with a red scarf reading a newspaper on the subway. The woman is wearing a scarf on the subway."
+  },
+  {
+    "entailment_pair": "Little boy about 5 or 6 years old wearing dark blue, dripping wet in either a lake or river. A 5 or 6 year old boy is swimming in a lake or river.",
+    "contradiction_pair": "Little boy about 5 or 6 years old wearing dark blue, dripping wet in either a lake or river. An  old man is swimming in a lake or river."
+  },
+  {
+    "entailment_pair": "the little boy sitting next to the girl is covering his face with his hand. A boy has covered his face.",
+    "contradiction_pair": "the little boy sitting next to the girl is covering his face with his hand. A girl has covered her face."
+  },
+  {
+    "entailment_pair": "Two young boys play with a puzzle in a classroom. Two children solve a puzzle in class.",
+    "contradiction_pair": "Two young boys play with a puzzle in a classroom. Two friends are playing a puzzle at home with there parents"
+  },
+  {
+    "entailment_pair": "Two young boys play with a puzzle in a classroom. Two children solve a puzzle in class.",
+    "contradiction_pair": "Two young boys play with a puzzle in a classroom. Two little girls play with barbies in school."
+  },
+  {
+    "entailment_pair": "A black man with sunglasses on his head, wearing a brown apron with a knife in his hand looking at chopped up food. A man with sunglasses looking at chopped food.",
+    "contradiction_pair": "A black man with sunglasses on his head, wearing a brown apron with a knife in his hand looking at chopped up food. A white man with sunglasses looking at chopped food."
+  },
+  {
+    "entailment_pair": "People are upside-down on a roller coaster. People on a roller coaster.",
+    "contradiction_pair": "People are upside-down on a roller coaster. People on a bus have their hands up."
+  },
+  {
+    "entailment_pair": "A child is splashed by water in an indoor swimming pool. A child is splashed in the pool.",
+    "contradiction_pair": "A child is splashed by water in an indoor swimming pool. A child is splashed by his father in the lake."
+  },
+  {
+    "entailment_pair": "A dark-haired woman in a white dress adjusts her high heel as she stands beside a table with a white tablecloth and two chairs beside a body of water. A woman is outdoors by the lake.",
+    "contradiction_pair": "A dark-haired woman in a white dress adjusts her high heel as she stands beside a table with a white tablecloth and two chairs beside a body of water. A man is outdoors preparing to serve a party by the garden."
+  },
+  {
+    "entailment_pair": "A girls is jumping in the sand. She is in the sand.",
+    "contradiction_pair": "A girls is jumping in the sand. She is jumping on rocks."
+  },
+  {
+    "entailment_pair": "Children playing soccer on a nice day. They are in a soccer game.",
+    "contradiction_pair": "Children playing soccer on a nice day. They are in a basketball game."
+  },
+  {
+    "entailment_pair": "Two women with black hair stand in front of plywood. Two women are near plywood.",
+    "contradiction_pair": "Two women with black hair stand in front of plywood. Two women picking up plywood to build a fort."
+  },
+  {
+    "entailment_pair": "Two women with black hair stand in front of plywood. Two women are near plywood.",
+    "contradiction_pair": "Two women with black hair stand in front of plywood. Two men are near plywood."
+  },
+  {
+    "entailment_pair": "A girl is splashed with water as she plays outdoors with other children. Children splashing a girl with water.",
+    "contradiction_pair": "A girl is splashed with water as she plays outdoors with other children. Siblings splashing their brother with water."
+  },
+  {
+    "entailment_pair": "An older gentleman in overalls standing next to his two hitched horses. An old man and his horses.",
+    "contradiction_pair": "An older gentleman in overalls standing next to his two hitched horses. An old woman and her farming horses."
+  },
+  {
+    "entailment_pair": "Two men in had hats are on ladders working on a house. Construction workers are fixing a house.",
+    "contradiction_pair": "Two men in had hats are on ladders working on a house. Construction workers are fixing a car."
+  },
+  {
+    "entailment_pair": "Two men in brown robes walk away from a columned building. Two men were wearing robes.",
+    "contradiction_pair": "Two men in brown robes walk away from a columned building. Two men were not walking."
+  },
+  {
+    "entailment_pair": "An elderly man is holding and looking at another man's hand. The man is looking at the man's hand.",
+    "contradiction_pair": "An elderly man is holding and looking at another man's hand. The man is looking at the woman's hand."
+  },
+  {
+    "entailment_pair": "An elderly woman wearing a flower shirt patiently waits for the train to stop. An elderly lady waiting for the train to stop.",
+    "contradiction_pair": "An elderly woman wearing a flower shirt patiently waits for the train to stop. An elderly lady waiting for the bus to stop."
+  },
+  {
+    "entailment_pair": "A brown dog playfully bites a white dog. the dogs are playing.",
+    "contradiction_pair": "A brown dog playfully bites a white dog. the dogs are sleeping"
+  },
+  {
+    "entailment_pair": "A brown dog playfully bites a white dog. the dogs are playing.",
+    "contradiction_pair": "A brown dog playfully bites a white dog. the cats are wresting over a toy"
+  },
+  {
+    "entailment_pair": "Two asian women hug one another while smiling outside of a white Sports Utility Vehicle. Two smiling asian women hugging outside of a white SUV.",
+    "contradiction_pair": "Two asian women hug one another while smiling outside of a white Sports Utility Vehicle. No women are outside of the white SUV."
+  },
+  {
+    "entailment_pair": "A man with an olive green shirt and messy hair plays a colorful drum set. A drum set is being played.",
+    "contradiction_pair": "A man with an olive green shirt and messy hair plays a colorful drum set. No one is playing the drum set."
+  },
+  {
+    "entailment_pair": "A little girl is licking a dinner plate and getting food all over her face. The little girl is getting food all over her face.",
+    "contradiction_pair": "A little girl is licking a dinner plate and getting food all over her face. A baby is enjoying her food and starts throwing her dinner plate with food all over her face"
+  },
+  {
+    "entailment_pair": "Two dogs fighting in the street. Dogs are fighting in the street.",
+    "contradiction_pair": "Two dogs fighting in the street. Two cats are fighting over a piece of steak."
+  },
+  {
+    "entailment_pair": "A man in a blue shirt is walking and there is a blue bucket that can be seen. The man is walking",
+    "contradiction_pair": "A man in a blue shirt is walking and there is a blue bucket that can be seen. The man is driving"
+  },
+  {
+    "entailment_pair": "A player on the white and blue team kicks a soccer ball toward his teammate while players on the red team watch. Two soccer teams are playing soccer",
+    "contradiction_pair": "A player on the white and blue team kicks a soccer ball toward his teammate while players on the red team watch. Two soccer teams are playing baseball"
+  },
+  {
+    "entailment_pair": "A bearded man in a penguin costume nears a man jogging by a water body. A bearded man in costume comes closer to a jogger.",
+    "contradiction_pair": "A bearded man in a penguin costume nears a man jogging by a water body. A man in fish costume comes closer to a jogger."
+  },
+  {
+    "entailment_pair": "A man kite surfing creates a wave. A man is surfing.",
+    "contradiction_pair": "A man kite surfing creates a wave. A man is sailing."
+  },
+  {
+    "entailment_pair": "A man tossing his son up in the air, but almost having him hit the ceiling. A child is tossed in the air.",
+    "contradiction_pair": "A man tossing his son up in the air, but almost having him hit the ceiling. A child is sleeping."
+  },
+  {
+    "entailment_pair": "A man wearing a black shirt is standing on top of a rock that says, \"life is short\". A man is wearing a black shirt on top of a rock.",
+    "contradiction_pair": "A man wearing a black shirt is standing on top of a rock that says, \"life is short\". A man is wearing a long sleeved shirt on a hill."
+  },
+  {
+    "entailment_pair": "Professional bowler in mid throw. A bowler rolls a bowling ball mid throw.",
+    "contradiction_pair": "Professional bowler in mid throw. An amateur woman rolls a bowling ball on the last throw of what she hopes to be a perfect game."
+  },
+  {
+    "entailment_pair": "A little white dog in running on the sidewalk. The dog ran away from it's owner.",
+    "contradiction_pair": "A little white dog in running on the sidewalk. The dog ran to it's owner."
+  },
+  {
+    "entailment_pair": "A woman straddling a wall, while reading a book. The woman reads a book.",
+    "contradiction_pair": "A woman straddling a wall, while reading a book. The woman watches a movie."
+  },
+  {
+    "entailment_pair": "A jogger running down the street. The jogger is out for a run.",
+    "contradiction_pair": "A jogger running down the street. The baby is wearing red running gear."
+  },
+  {
+    "entailment_pair": "A man wearing a jersey with the number 13 on it is ready to bat at a ball while people in the stands look on. the man is wearing a jersey.",
+    "contradiction_pair": "A man wearing a jersey with the number 13 on it is ready to bat at a ball while people in the stands look on. the man is not playing a sport."
+  },
+  {
+    "entailment_pair": "A fireman standing on top of a firetruck. A fireman stands on a fire truck.",
+    "contradiction_pair": "A fireman standing on top of a firetruck. A man sits under a truck."
+  },
+  {
+    "entailment_pair": "a woman is showing two children something. A woman is showing children.",
+    "contradiction_pair": "a woman is showing two children something. A man is showing adults."
+  },
+  {
+    "entailment_pair": "A dog standing in shallow water on a red leash. A dog is in the water with a red leash.",
+    "contradiction_pair": "A dog standing in shallow water on a red leash. The cat hates the water."
+  },
+  {
+    "entailment_pair": "Sea coastguards are in the blue waters again always ready to save lives. Sea coastguards are in water.",
+    "contradiction_pair": "Sea coastguards are in the blue waters again always ready to save lives. Sea coastguards are on a car and holding floatation devices."
+  },
+  {
+    "entailment_pair": "A driver with a white helmet is sitting in a yellow race car. A human wearing a helmet is sitting",
+    "contradiction_pair": "A driver with a white helmet is sitting in a yellow race car. A tall giraffe is sitting"
+  },
+  {
+    "entailment_pair": "A blond-haired lady is sitting at a desk with a yellow map hanging on the wall. The blond-haired lady is sitting at a desk.",
+    "contradiction_pair": "A blond-haired lady is sitting at a desk with a yellow map hanging on the wall. The lady is pacing around the room."
+  },
+  {
+    "entailment_pair": "Man performing in front of an audience. A man is performing.",
+    "contradiction_pair": "Man performing in front of an audience. A girl is sleeping."
+  },
+  {
+    "entailment_pair": "A blond businessman in a suit walks on a sidewalk in a city. A man is walking on a sidewalk.",
+    "contradiction_pair": "A blond businessman in a suit walks on a sidewalk in a city. A man is walking on a boardwalk."
+  },
+  {
+    "entailment_pair": "A baby in a blue outfit, wrapped in a blanket, is sucking on her pacifier while laying down. The baby is wrapped in a blue blanket while laying down",
+    "contradiction_pair": "A baby in a blue outfit, wrapped in a blanket, is sucking on her pacifier while laying down. The baby is not wrapped in a blue blanket"
+  },
+  {
+    "entailment_pair": "A hiker is posing in front of snowy mountains. A hiker is posing.",
+    "contradiction_pair": "A hiker is posing in front of snowy mountains. A stranger is taking the picture for a surfer."
+  },
+  {
+    "entailment_pair": "A tall, thin, brunette girl wearing combat boots standing on a sidewalk. A girl is standing on the sidewalk.",
+    "contradiction_pair": "A tall, thin, brunette girl wearing combat boots standing on a sidewalk. A man sat on the couch."
+  },
+  {
+    "entailment_pair": "Two dogs playing in the water. The dogs are wet.",
+    "contradiction_pair": "Two dogs playing in the water. The dogs are in a car."
+  },
+  {
+    "entailment_pair": "A group of people standing in front of a food stamp buying food. A group buying food.",
+    "contradiction_pair": "A group of people standing in front of a food stamp buying food. A group sells food at a Farmer's Market."
+  },
+  {
+    "entailment_pair": "Many people are crowding around a lady in a red shirt who is laying down hurt next to two bikes. Many people are crowding around her.",
+    "contradiction_pair": "Many people are crowding around a lady in a red shirt who is laying down hurt next to two bikes. Some people are crowding around her."
+  },
+  {
+    "entailment_pair": "One man playing soccer while a person in the background watches. A person watches a man play soccer.",
+    "contradiction_pair": "One man playing soccer while a person in the background watches. There are two people playing soccer."
+  },
+  {
+    "entailment_pair": "Two white horses are pulling a carriage on a the street. There is a carriage.",
+    "contradiction_pair": "Two white horses are pulling a carriage on a the street. There are a lot of carriages."
+  },
+  {
+    "entailment_pair": "a muzzled white dog is running on the grass. The muzzled dog is outside.",
+    "contradiction_pair": "a muzzled white dog is running on the grass. The dog is sleeping."
+  },
+  {
+    "entailment_pair": "A child runs with a football. A child is moving his feet fast.",
+    "contradiction_pair": "A child runs with a football. A child runs with a spherical ball."
+  },
+  {
+    "entailment_pair": "A man preparing a white volkswagen to be towed by a AAA certified tow-truck. A truck is going to tow an  white volkswagon.",
+    "contradiction_pair": "A man preparing a white volkswagen to be towed by a AAA certified tow-truck. A truck is going to tow  black volkswagon."
+  },
+  {
+    "entailment_pair": "Two children running down a sand hill. Two children running down a sand dune.",
+    "contradiction_pair": "Two children running down a sand hill. Two children walking down a sand dune."
+  },
+  {
+    "entailment_pair": "A man is standing inside a subway train with his mouth wide open. The man is going somewhere.",
+    "contradiction_pair": "A man is standing inside a subway train with his mouth wide open. The man is biting his lips."
+  },
+  {
+    "entailment_pair": "A man in formal wear is posing in front of a building. the man is in formal wear",
+    "contradiction_pair": "A man in formal wear is posing in front of a building. the man is in a dress"
+  },
+  {
+    "entailment_pair": "A baby is sitting down with his mouth open. A bays is sitting.",
+    "contradiction_pair": "A baby is sitting down with his mouth open. A child is standing."
+  },
+  {
+    "entailment_pair": "two men who appear to be doing the same thing, but on a different scale of painting. Two men are painting.",
+    "contradiction_pair": "two men who appear to be doing the same thing, but on a different scale of painting. Two men are walking."
+  },
+  {
+    "entailment_pair": "Two women sitting at a table in a restaurant. The women sitting at a table in a restaurant.",
+    "contradiction_pair": "Two women sitting at a table in a restaurant. People sitting down outside."
+  },
+  {
+    "entailment_pair": "Little boy dressed in blue wearing cleats. A little boy is wearing cleats.",
+    "contradiction_pair": "Little boy dressed in blue wearing cleats. A little boy is learning how to swim."
+  },
+  {
+    "entailment_pair": "A man with a yellow shirt and black hat is on a path in the wilderness. A man is on a path.",
+    "contradiction_pair": "A man with a yellow shirt and black hat is on a path in the wilderness. A man in a green hat is on a path"
+  },
+  {
+    "entailment_pair": "a man cooking food for a festival business in the city A man cooking food for the festival.",
+    "contradiction_pair": "a man cooking food for a festival business in the city A woman eating food for the festival."
+  },
+  {
+    "entailment_pair": "a black dog splashes in the water. A dog is in water.",
+    "contradiction_pair": "a black dog splashes in the water. A dog hates water."
+  },
+  {
+    "entailment_pair": "A man is singing and playing a guitar. The man is playing a guitar.",
+    "contradiction_pair": "A man is singing and playing a guitar. The man is not singing."
+  },
+  {
+    "entailment_pair": "A cyclist in a red, yellow and black uniform, including a helmet is performing a trick on his bike. The cyclist is wearing a helmet.",
+    "contradiction_pair": "A cyclist in a red, yellow and black uniform, including a helmet is performing a trick on his bike. The cyclist is wearing a blue uniform."
+  },
+  {
+    "entailment_pair": "A guy standing on a moving dirt bike while wearing blue, black and yellow. A guy is standing on a dirt bike.",
+    "contradiction_pair": "A guy standing on a moving dirt bike while wearing blue, black and yellow. A guy is sitting on a dirt bike."
+  },
+  {
+    "entailment_pair": "Two girls in green hooded sweatshirts and aviator sunglasses have decals on their faces. Two girls have their faces painted.",
+    "contradiction_pair": "Two girls in green hooded sweatshirts and aviator sunglasses have decals on their faces. Two girls are showing their team spirit by having their faces washed."
+  },
+  {
+    "entailment_pair": "A man in a navy blue jacket holding a tool in his dirty hand. A man is holding a tool.",
+    "contradiction_pair": "A man in a navy blue jacket holding a tool in his dirty hand. A man is holding a stool."
+  },
+  {
+    "entailment_pair": "Older man standing next to a green, yellow and white taxi. older man next to a taxi.",
+    "contradiction_pair": "Older man standing next to a green, yellow and white taxi. lder man next to a bicycle."
+  },
+  {
+    "entailment_pair": "The blue jersey softball player is sliding on to base kicking up sand, while the red jersey softball player is trying to tag her out. Two teams are playing softball.",
+    "contradiction_pair": "The blue jersey softball player is sliding on to base kicking up sand, while the red jersey softball player is trying to tag her out. Two good  softball players are having fun."
+  },
+  {
+    "entailment_pair": "The young couple are enjoying something to drink. The drinks are being enjoyed by the young couple sipping on them.",
+    "contradiction_pair": "The young couple are enjoying something to drink. The young couple hates the drinks they were served."
+  },
+  {
+    "entailment_pair": "A shirtless man in gray pants works at a conveyor belt beside a blue tarp on a boat which is surrounded by gray water. A shirtless man works at beside a blue tarp.",
+    "contradiction_pair": "A shirtless man in gray pants works at a conveyor belt beside a blue tarp on a boat which is surrounded by gray water. A man with clothes on in a  house."
+  },
+  {
+    "entailment_pair": "There is a group of five men in dark blue outfits and one is playing an accordion. A lot of men.",
+    "contradiction_pair": "There is a group of five men in dark blue outfits and one is playing an accordion. A lot of tall women."
+  },
+  {
+    "entailment_pair": "Four people are riding in a bright orange boat wearing life vests and white helmets. Some people are in an orange boat.",
+    "contradiction_pair": "Four people are riding in a bright orange boat wearing life vests and white helmets. Some people are in a canoe."
+  },
+  {
+    "entailment_pair": "A band consisting of a guitar payer, banjo player, and accordion player, performs as a group of middle-aged people dance on the dance floor. The band is performing for a group of middles aged people.",
+    "contradiction_pair": "A band consisting of a guitar payer, banjo player, and accordion player, performs as a group of middle-aged people dance on the dance floor. The band is performing for a group old of old people."
+  },
+  {
+    "entailment_pair": "Men stand at the edge of a large hole in the street as cement is poured into the hole. Men standing near wet cement.",
+    "contradiction_pair": "Men stand at the edge of a large hole in the street as cement is poured into the hole. Men standing near a frozen lake."
+  },
+  {
+    "entailment_pair": "Two people are swimming in a pool with a ball. Two people are wet.",
+    "contradiction_pair": "Two people are swimming in a pool with a ball. Two people are playing ice hockey."
+  },
+  {
+    "entailment_pair": "Two people are swimming in a pool with a ball. people swimming with ball",
+    "contradiction_pair": "Two people are swimming in a pool with a ball. Two people are playing ice hockey."
+  },
+  {
+    "entailment_pair": "Man in a blue coat holding a sign. A sign was held by a man in a blue coat.",
+    "contradiction_pair": "Man in a blue coat holding a sign. No one wearing a blue coat held a sign."
+  },
+  {
+    "entailment_pair": "A woman and child are on the floor looking at a book. The woman and her child are looking at a book",
+    "contradiction_pair": "A woman and child are on the floor looking at a book. The woman and her child are reading a magazine"
+  },
+  {
+    "entailment_pair": "A young child in violet clothes arches her back and touches the ground with her hands so that she is looking outward and upside down. A young girl in clothing.",
+    "contradiction_pair": "A young child in violet clothes arches her back and touches the ground with her hands so that she is looking outward and upside down. A old person in clothing."
+  },
+  {
+    "entailment_pair": "A short-haired fairly young women is running in some type of race and is a man behind her running in the same race. The man is running behind the woman.",
+    "contradiction_pair": "A short-haired fairly young women is running in some type of race and is a man behind her running in the same race. The woman is running behind the man."
+  },
+  {
+    "entailment_pair": "A man wearing a reddish beard, wife beater shirt, torn and dirty blue jeans, standing next to an aqua blue bench with a six pack of beer laying on its seat, and a young girl in a fuchsia pink shirt and striped pants, gazing up at him. The man is wearing blue jeans.",
+    "contradiction_pair": "A man wearing a reddish beard, wife beater shirt, torn and dirty blue jeans, standing next to an aqua blue bench with a six pack of beer laying on its seat, and a young girl in a fuchsia pink shirt and striped pants, gazing up at him. The young girl is looking down at her feet."
+  },
+  {
+    "entailment_pair": "Four men wearing helmets are working on a road. The workers have helmets.",
+    "contradiction_pair": "Four men wearing helmets are working on a road. No one showed up to work today."
+  },
+  {
+    "entailment_pair": "An archer releases his arrow while another awaits his turn. The archer is releasing an arrow.",
+    "contradiction_pair": "An archer releases his arrow while another awaits his turn. The archer is waiting his turn."
+  },
+  {
+    "entailment_pair": "A woman in a white long-sleeve shirt is leaning against a sleeping man in a green plaid shirt to attempt to sleep while sitting in a bus. The man on the bus is looking out the window.",
+    "contradiction_pair": "A woman in a white long-sleeve shirt is leaning against a sleeping man in a green plaid shirt to attempt to sleep while sitting in a bus. There is no man looking out any window."
+  },
+  {
+    "entailment_pair": "A race car takes a turn on a dirt road. A racing car turns on the road.",
+    "contradiction_pair": "A race car takes a turn on a dirt road. A racing car overturns on the road."
+  },
+  {
+    "entailment_pair": "Workers in a factory watch a machine. Workers watch a machine.",
+    "contradiction_pair": "Workers in a factory watch a machine. Workers contemplate their security guards."
+  },
+  {
+    "entailment_pair": "a man wearing a yellow shirt and white hard hat stands inside a crevice between two rock faces. A man wearing a yellow shirt inspects a crevice between two rock faces.",
+    "contradiction_pair": "a man wearing a yellow shirt and white hard hat stands inside a crevice between two rock faces. A man stands outside a crevice between four rocks."
+  },
+  {
+    "entailment_pair": "A man is wearing an apron, standing in the kitchen holding a plate. The man is holding a plate.",
+    "contradiction_pair": "A man is wearing an apron, standing in the kitchen holding a plate. The man is holding a kitchen"
+  },
+  {
+    "entailment_pair": "Men race their bikes on a road. Men are racing their bikes.",
+    "contradiction_pair": "Men race their bikes on a road. Men are racing their bikes on the  grass."
+  },
+  {
+    "entailment_pair": "A man known as Deleon speaks at a Q&A. Deleon is speaking in front of people.",
+    "contradiction_pair": "A man known as Deleon speaks at a Q&A. Deleon is reading quietly about sex."
+  },
+  {
+    "entailment_pair": "a man in white shorts and a black shirt is paragliding on the ocean A man is paragliding over the ocean.",
+    "contradiction_pair": "a man in white shorts and a black shirt is paragliding on the ocean A man is swimming in the ocean."
+  },
+  {
+    "entailment_pair": "A middle-aged woman wearing a black sleeveless blouse applies mascara in a mirror. The woman is wearing a black blouse.",
+    "contradiction_pair": "A middle-aged woman wearing a black sleeveless blouse applies mascara in a mirror. The woman is twenty years old."
+  },
+  {
+    "entailment_pair": "A man is sitting on the floor outside a door and his head on his chin. The man sitting on the floor outside a door.",
+    "contradiction_pair": "A man is sitting on the floor outside a door and his head on his chin. The man sitting on the floor at a door."
+  },
+  {
+    "entailment_pair": "A sandy brown dog is playing with a soccer ball outside. A puppy running after a soccer ball.",
+    "contradiction_pair": "A sandy brown dog is playing with a soccer ball outside. A puppy running away from a soccer ball."
+  },
+  {
+    "entailment_pair": "Women in a rock band perform on stage. Women are performing.",
+    "contradiction_pair": "Women in a rock band perform on stage. Women are learning."
+  },
+  {
+    "entailment_pair": "A man is standing in the doorway of a building containing a garage door painted with \"No Parking. A man is standing in the doorway.",
+    "contradiction_pair": "A man is standing in the doorway of a building containing a garage door painted with \"No Parking. The man is sitting at home watching TV."
+  },
+  {
+    "entailment_pair": "Three men discuss business over beers at a bar. They are talking while drinking beer.",
+    "contradiction_pair": "Three men discuss business over beers at a bar. They are quietly drinking beer."
+  },
+  {
+    "entailment_pair": "A black singer with short, spiked hair plays guitar and sings, while a bassist plays behind him. Someone is singing.",
+    "contradiction_pair": "A black singer with short, spiked hair plays guitar and sings, while a bassist plays behind him. No one is singing."
+  },
+  {
+    "entailment_pair": "A view of a park during the daytime with large skyscrapers in the background. It is daytime outside",
+    "contradiction_pair": "A view of a park during the daytime with large skyscrapers in the background. It is nighttime outside"
+  },
+  {
+    "entailment_pair": "A woman in a string bathing suit with a man on a boardwalk on a foggy day. A woman and man in the fog.",
+    "contradiction_pair": "A woman in a string bathing suit with a man on a boardwalk on a foggy day. A woman and man in the sun."
+  },
+  {
+    "entailment_pair": "A man without a shirt is standing next to two other men in front of a large boat. Guys by a large boat.",
+    "contradiction_pair": "A man without a shirt is standing next to two other men in front of a large boat. Guys by a famous painting."
+  },
+  {
+    "entailment_pair": "A little girl cutting up paper. A girl has paper.",
+    "contradiction_pair": "A little girl cutting up paper. A girl glues some paper."
+  },
+  {
+    "entailment_pair": "A man in an orange vest is facing away from the camera rising on a bus. A man faces away from the camera.",
+    "contradiction_pair": "A man in an orange vest is facing away from the camera rising on a bus. A man faces towards the bus."
+  },
+  {
+    "entailment_pair": "Three children playing on swings in a small park, one little girl wearing pink has her stomach on the swing, a little boy wearing navy track pants and a yellow shirt is half on and half off the swing, and the last little boy is standing in front of the boy on the swing. Young humans playing.",
+    "contradiction_pair": "Three children playing on swings in a small park, one little girl wearing pink has her stomach on the swing, a little boy wearing navy track pants and a yellow shirt is half on and half off the swing, and the last little boy is standing in front of the boy on the swing. Silly humans sleeping"
+  },
+  {
+    "entailment_pair": "A group of children gathers together to watch a school play. Children are watching a school play.",
+    "contradiction_pair": "A group of children gathers together to watch a school play. Children are sleeping at a movie."
+  },
+  {
+    "entailment_pair": "A man in a white shirt is fixing the tire of a crimson bike. A human fixing a tire.",
+    "contradiction_pair": "A man in a white shirt is fixing the tire of a crimson bike. A tall human fixing a tire on a car."
+  },
+  {
+    "entailment_pair": "Boy dressed in black is doing a skateboarding jump with a crowd watching. A boy in black.",
+    "contradiction_pair": "Boy dressed in black is doing a skateboarding jump with a crowd watching. A tall woman in black."
+  },
+  {
+    "entailment_pair": "A man in a blue shirt and black shorts has an orange sun visor on his head. The man is wearing an orange visor.",
+    "contradiction_pair": "A man in a blue shirt and black shorts has an orange sun visor on his head. The man is wearing a blue visor."
+  },
+  {
+    "entailment_pair": "A young girl in white has pinned down another girl wearing blue that is lying face down on the ground. A young girl pins down another girl.",
+    "contradiction_pair": "A young girl in white has pinned down another girl wearing blue that is lying face down on the ground. A young boy pins down another girl."
+  },
+  {
+    "entailment_pair": "A person wearing a short-sleeved light blue shirt over a long-sleeved white shirt and blue jeans is holding a long-lensed camera to his face while standing next to a red colored railroad car. A person is wearing a shirt.",
+    "contradiction_pair": "A person wearing a short-sleeved light blue shirt over a long-sleeved white shirt and blue jeans is holding a long-lensed camera to his face while standing next to a red colored railroad car. A person is wearing a black shirt."
+  },
+  {
+    "entailment_pair": "A dog swimming along the ocean with a bark in its mouth. A dog with bark in its mouth, is swimming in the ocean.",
+    "contradiction_pair": "A dog swimming along the ocean with a bark in its mouth. A dog with a bird in it's mouth swam back to shore."
+  },
+  {
+    "entailment_pair": "A man stands in the distance on the ocean while he stands on a small boat. The boat is where the man stands.",
+    "contradiction_pair": "A man stands in the distance on the ocean while he stands on a small boat. The boat is on the river."
+  },
+  {
+    "entailment_pair": "Two men hanging out together. Two men are hanging out",
+    "contradiction_pair": "Two men hanging out together. Five girls are hanging out"
+  },
+  {
+    "entailment_pair": "A young child with blond-hair and yellow boots plays with a shovel, rocks and a dump truck. A child is playing.",
+    "contradiction_pair": "A young child with blond-hair and yellow boots plays with a shovel, rocks and a dump truck. An old man is digging for buried treasure."
+  },
+  {
+    "entailment_pair": "A young woman in a blue shirt stands, holding a young girl in a denim dress. the woman is wearing a shirt",
+    "contradiction_pair": "A young woman in a blue shirt stands, holding a young girl in a denim dress. the woman has on a black shirt"
+  },
+  {
+    "entailment_pair": "Three guys sitting on rocks looking at the scenery. The people are not standing.",
+    "contradiction_pair": "Three guys sitting on rocks looking at the scenery. The people are enjoying a soft seat."
+  },
+  {
+    "entailment_pair": "Children pose in front of a man on a motorcycle in a dirt lot. The children are posing in front of a man.",
+    "contradiction_pair": "Children pose in front of a man on a motorcycle in a dirt lot. The children are posing behind a man."
+  },
+  {
+    "entailment_pair": "A boy wearing a life vest suspended in the air. A boy is wearing a life vest",
+    "contradiction_pair": "A boy wearing a life vest suspended in the air. A boy is wearing only shorts"
+  },
+  {
+    "entailment_pair": "Two old men, one holding a bag and one wearing a hat, walk down a leaf-covered path through the trees. The old friends walk together through the alleyways.",
+    "contradiction_pair": "Two old men, one holding a bag and one wearing a hat, walk down a leaf-covered path through the trees. The old friends walk slowly together through the arboretum."
+  },
+  {
+    "entailment_pair": "A little boy in a yellow tee-shirt is taking a bite of a banana. A little boy in yellow is chewing on a banana.",
+    "contradiction_pair": "A little boy in a yellow tee-shirt is taking a bite of a banana. A little boy in yellow is eating a vegetable."
+  },
+  {
+    "entailment_pair": "A man walking up uneven, rocky, steps carrying a backpack loaded with vegetation. A man walks carrying plants in his backpack.",
+    "contradiction_pair": "A man walking up uneven, rocky, steps carrying a backpack loaded with vegetation. A man walks carrying rocks in his backpack."
+  },
+  {
+    "entailment_pair": "Children in school taking a picture with their teacher. People are getting their picture taken.",
+    "contradiction_pair": "Children in school taking a picture with their teacher. People are getting their hair cut."
+  },
+  {
+    "entailment_pair": "Two people outside building at sunset. Two people are outside.",
+    "contradiction_pair": "Two people outside building at sunset. Two people are outside watching the sunrise."
+  },
+  {
+    "entailment_pair": "Several people riding camels 2 per camel in the desert. People enjoying a camel ride.",
+    "contradiction_pair": "Several people riding camels 2 per camel in the desert. People enjoying a river tour."
+  },
+  {
+    "entailment_pair": "An oriental woman is handling a tray of fruit and smiling while surrounded by an array of similar trays of fruit in a colorful display. An oriental woman has a tray of fruit in her hands.",
+    "contradiction_pair": "An oriental woman is handling a tray of fruit and smiling while surrounded by an array of similar trays of fruit in a colorful display. A woman is carrying some fruit on a tray, surrounded by a display of flowers"
+  },
+  {
+    "entailment_pair": "A man is swinging on a rope swing into a lake. A man is swinging into a lake.",
+    "contradiction_pair": "A man is swinging on a rope swing into a lake. A man is swinging into the ocean."
+  },
+  {
+    "entailment_pair": "Two men are walking past a building that looks like a castle. The men are walking.",
+    "contradiction_pair": "Two men are walking past a building that looks like a castle. The men are cycling."
+  },
+  {
+    "entailment_pair": "Man in green shirt and black pants is jumping in the laundry room. A man is jumping in the laundry room.",
+    "contradiction_pair": "Man in green shirt and black pants is jumping in the laundry room. A man is sleeping on a table in the laundry room."
+  },
+  {
+    "entailment_pair": "Two young women are walking and having a conversation. The women are talking to each other.",
+    "contradiction_pair": "Two young women are walking and having a conversation. The women are driving."
+  },
+  {
+    "entailment_pair": "A man is carrying a plastic case over his head amongst a group of people. The plastic case is over his head",
+    "contradiction_pair": "A man is carrying a plastic case over his head amongst a group of people. The plastic case is on a mans side."
+  },
+  {
+    "entailment_pair": "man being thrown off horse in a rodeo A horse throws off a man at the rodeo.",
+    "contradiction_pair": "man being thrown off horse in a rodeo A brown horse throws off a girl."
+  },
+  {
+    "entailment_pair": "Number 13 reaches out as he turns directions in an effort to deflect the anticipated path of the football during the game. Someone is trying to block a football to prevent losses.",
+    "contradiction_pair": "Number 13 reaches out as he turns directions in an effort to deflect the anticipated path of the football during the game. There are people playingbasketball."
+  },
+  {
+    "entailment_pair": "A young boy is dressed in a blue helmet, sweater, jeans and sneakers looks like he is going to go zip lining. A boy got dressed in a sweater, jeans, and sneakers.",
+    "contradiction_pair": "A young boy is dressed in a blue helmet, sweater, jeans and sneakers looks like he is going to go zip lining. A boy got dressed to go ski-diving."
+  },
+  {
+    "entailment_pair": "Two kids play hockey on a pond. Two kids are playing hockey.",
+    "contradiction_pair": "Two kids play hockey on a pond. Three adults are playing baseball."
+  },
+  {
+    "entailment_pair": "The man is standing next to a dog, while the dog jumps in the air. The male is standing next to the animal while the dog is jumping.",
+    "contradiction_pair": "The man is standing next to a dog, while the dog jumps in the air. The men is standing next to the dog while the cat is barking."
+  },
+  {
+    "entailment_pair": "Three men in an art gallery posing for the camera. Men are nearby in the art gallery. ",
+    "contradiction_pair": "Three men in an art gallery posing for the camera. No men are standing nearby."
+  },
+  {
+    "entailment_pair": "Three men climb a natural waterfall rock face. Three men climb rocks.",
+    "contradiction_pair": "Three men climb a natural waterfall rock face. Three men climb stairs in the summer."
+  },
+  {
+    "entailment_pair": "A man in a green kilt is relaxing on the sofa. A man is relaxing on a sofa",
+    "contradiction_pair": "A man in a green kilt is relaxing on the sofa. A man is relaxing on the ground"
+  },
+  {
+    "entailment_pair": "A man with a red shirt and white shorts is walking near a man with a white shirt and black pants down a busy street. Two men are walking to work down a busy street.",
+    "contradiction_pair": "A man with a red shirt and white shorts is walking near a man with a white shirt and black pants down a busy street. Two men are sitting in a cafe."
+  },
+  {
+    "entailment_pair": "Two men are playing soccer. The men are playing soccer.",
+    "contradiction_pair": "Two men are playing soccer. The men are on the plane."
+  },
+  {
+    "entailment_pair": "A bird splashing in a puddle The bird is playing in a puddle.",
+    "contradiction_pair": "A bird splashing in a puddle The squirrel is playing with another squirrel."
+  },
+  {
+    "entailment_pair": "Two lab scientists look in a book to discover what is under the microscope. two scientists are using a microscope.",
+    "contradiction_pair": "Two lab scientists look in a book to discover what is under the microscope. two scientists are not using a microscope."
+  },
+  {
+    "entailment_pair": "A child plays with a water gun in a pool. A child playing in a pool with a water gun.",
+    "contradiction_pair": "A child plays with a water gun in a pool. A child playing in the sand with a water gun."
+  },
+  {
+    "entailment_pair": "An aged woman is looking into the camera while the inside of her hut is shown. An aged woman in a hut is looking into a camera.",
+    "contradiction_pair": "An aged woman is looking into the camera while the inside of her hut is shown. A woman outside a hut looks into a camera."
+  },
+  {
+    "entailment_pair": "A woman off her bike looking at the area. The woman was looking at the area.",
+    "contradiction_pair": "A woman off her bike looking at the area. The woman didn't stop to look at the area."
+  },
+  {
+    "entailment_pair": "A smiling man on a horse in front of brush and woods. A man enjoys time with his horse.",
+    "contradiction_pair": "A smiling man on a horse in front of brush and woods. A man spends a day at the veterinarian  with his horse."
+  },
+  {
+    "entailment_pair": "The lady is dressed in white. A woman is wearing white.",
+    "contradiction_pair": "The lady is dressed in white. A woman is wearing pink."
+  },
+  {
+    "entailment_pair": "A young girl is kicking a soccer ball in the grass. A girl is playing soccer",
+    "contradiction_pair": "A young girl is kicking a soccer ball in the grass. A girl is playing basketball with a friend"
+  },
+  {
+    "entailment_pair": "A man covered with a red shirt and wearing sunglasses is relaxing on a porch with a newspaper. A man is relaxing on a porch with a newspaper.",
+    "contradiction_pair": "A man covered with a red shirt and wearing sunglasses is relaxing on a porch with a newspaper. A man is dancing on a porch with a newspaper since there is no power supply."
+  },
+  {
+    "entailment_pair": "Train operator on a stopped train. A man is operating a train.",
+    "contradiction_pair": "Train operator on a stopped train. A man is operating a train at high speed."
+  },
+  {
+    "entailment_pair": "A baby girl looking at a black and white cat while holding a toy. The girl is holding a toy.",
+    "contradiction_pair": "A baby girl looking at a black and white cat while holding a toy. The girl is looking at a dog."
+  },
+  {
+    "entailment_pair": "A young woman wearing a blue button shirt over a white shirt holds a microphone in her right hand. A young woman holding something.",
+    "contradiction_pair": "A young woman wearing a blue button shirt over a white shirt holds a microphone in her right hand. A young woman holding a book."
+  },
+  {
+    "entailment_pair": "A young woman wearing a blue button shirt over a white shirt holds a microphone in her right hand. A young woman holding a microphone.",
+    "contradiction_pair": "A young woman wearing a blue button shirt over a white shirt holds a microphone in her right hand. A young woman holding a book."
+  },
+  {
+    "entailment_pair": "A surfboard is shown gliding through the water with a person standing on it. A person is stnding on a surfboard.",
+    "contradiction_pair": "A surfboard is shown gliding through the water with a person standing on it. A person is gliding on  a hang glider."
+  },
+  {
+    "entailment_pair": "Two boys throw bowling balls down lane. Two boys are bowling.",
+    "contradiction_pair": "Two boys throw bowling balls down lane. Two boys are skating with two girls."
+  },
+  {
+    "entailment_pair": "A man in a wetsuit rides a surfboard on a wave with a bright sun and blue sky in the background. The man is outdoors.",
+    "contradiction_pair": "A man in a wetsuit rides a surfboard on a wave with a bright sun and blue sky in the background. The man is indoors."
+  },
+  {
+    "entailment_pair": "A girl in a mostly navy blue uniform is playing baseball. A girl plays baseball in a uniform.",
+    "contradiction_pair": "A girl in a mostly navy blue uniform is playing baseball. No girl in mostly navy blue is playing baseball."
+  },
+  {
+    "entailment_pair": "An Asian couple are getting married while four people spectate. The couple is dressed in wedding attire.",
+    "contradiction_pair": "An Asian couple are getting married while four people spectate. The couple is dressed in funeral attire."
+  },
+  {
+    "entailment_pair": "A man is helping someone put on a fancy robe. A man is helping someone else to put on a fancy robe.",
+    "contradiction_pair": "A man is helping someone put on a fancy robe. A man is putting on a fancy robe so he can go out to dinner in style."
+  },
+  {
+    "entailment_pair": "Two men hiking in the snowy wilderness. Its a pleasurable activity.",
+    "contradiction_pair": "Two men hiking in the snowy wilderness. Its a miserable activity."
+  },
+  {
+    "entailment_pair": "The girl in the white dress is paying her bill at the counter. The woman is paying her bill.",
+    "contradiction_pair": "The girl in the white dress is paying her bill at the counter. The man wants to pay her bill quickly."
+  },
+  {
+    "entailment_pair": "A ballerina in a black leotard leaps through the air. A dancer jumps through the air.",
+    "contradiction_pair": "A ballerina in a black leotard leaps through the air. A cripple jumps through the air."
+  },
+  {
+    "entailment_pair": "1 man singing and 1 man playing a saxophone in a concert. A man sings and another man plays a saxophone.",
+    "contradiction_pair": "1 man singing and 1 man playing a saxophone in a concert. A man sleeps and another man plays a tuba."
+  },
+  {
+    "entailment_pair": "Two men talk on the street. Two men are talking.",
+    "contradiction_pair": "Two men talk on the street. Two men are on the grass."
+  },
+  {
+    "entailment_pair": "A toddler being helped out of a pool. The youngster being helped out of the pool",
+    "contradiction_pair": "A toddler being helped out of a pool. The man is being helped out of the pool."
+  },
+  {
+    "entailment_pair": "A man in a safety vest and black hat wearing rubber gloves is crouched down on a corner of an intersection, doing something with a stick. The man is in the corner of an intersection.",
+    "contradiction_pair": "A man in a safety vest and black hat wearing rubber gloves is crouched down on a corner of an intersection, doing something with a stick. A woman is poking a dead animal with a stick."
+  },
+  {
+    "entailment_pair": "A man in a safety vest and black hat wearing rubber gloves is crouched down on a corner of an intersection, doing something with a stick. A man is dressed in a way to be as safe as possible.",
+    "contradiction_pair": "A man in a safety vest and black hat wearing rubber gloves is crouched down on a corner of an intersection, doing something with a stick. A woman is poking a dead animal with a stick."
+  },
+  {
+    "entailment_pair": "A young woman stoops to feed a small dog on a brick-paved street. A young woman feeds a dog.",
+    "contradiction_pair": "A young woman stoops to feed a small dog on a brick-paved street. A young woman feeds a homeless cat."
+  },
+  {
+    "entailment_pair": "a blond girl in a white dress holding a bird in a tree. A lady is wearing a dress holding a bird in a tree.",
+    "contradiction_pair": "a blond girl in a white dress holding a bird in a tree. A lady is wearing a dress holding a koala in a tree."
+  },
+  {
+    "entailment_pair": "A yellow backhoe digging dirt and rocks in a field by a road. A backhoe is digging dirt.",
+    "contradiction_pair": "A yellow backhoe digging dirt and rocks in a field by a road. A backhoe is digging only rocks."
+  },
+  {
+    "entailment_pair": "A man with a silver watch is pouring cream into a coffee. The watch is silver.",
+    "contradiction_pair": "A man with a silver watch is pouring cream into a coffee. The watch is only gold."
+  },
+  {
+    "entailment_pair": "Two female children are in a bath together. the girls are wet",
+    "contradiction_pair": "Two female children are in a bath together. the girls are dry"
+  },
+  {
+    "entailment_pair": "A muscular man with a multicolored mohawk shows off his physique. A muscular man in a mohawk shows off his body.",
+    "contradiction_pair": "A muscular man with a multicolored mohawk shows off his physique. A muscular man who is bald shows off his body."
+  },
+  {
+    "entailment_pair": "A woman and two men wearing black jackets. More than one person wears black.",
+    "contradiction_pair": "A woman and two men wearing black jackets. Two people wear brown."
+  },
+  {
+    "entailment_pair": "A little boy in blue is running through a pile of brown leaves. boy playing in the leaves.",
+    "contradiction_pair": "A little boy in blue is running through a pile of brown leaves. boy playing in the snow."
+  },
+  {
+    "entailment_pair": "Man wearing a black and red striped shirt taking a photo next to a lion statue. The man is posing next to a lion statue.",
+    "contradiction_pair": "Man wearing a black and red striped shirt taking a photo next to a lion statue. The man is posing next to a statue of a penguin."
+  },
+  {
+    "entailment_pair": "A man with a beard, wearing a red shirt with gray sleeves and work gloves, pulling on a rope. a man is pulling a rope.",
+    "contradiction_pair": "A man with a beard, wearing a red shirt with gray sleeves and work gloves, pulling on a rope. no men with a beard are pulling a rope."
+  },
+  {
+    "entailment_pair": "A group of students dressed in sweatshirts and jackets head towards the right. A group who attend class is heading somewhere.",
+    "contradiction_pair": "A group of students dressed in sweatshirts and jackets head towards the right. A kindergarten class is walking to the left."
+  },
+  {
+    "entailment_pair": "A woman is completing a picture of a young woman. There is a woman making a picture.",
+    "contradiction_pair": "A woman is completing a picture of a young woman. There is woman making nice food for no reason."
+  },
+  {
+    "entailment_pair": "A man is making his girlfriend laugh by playing with his nose. The girlfriend is laughing because her boyfriend is playing with his nose.",
+    "contradiction_pair": "A man is making his girlfriend laugh by playing with his nose. The girlfriend is laughing because her boyfriend is not playing with his nose."
+  },
+  {
+    "entailment_pair": "Two asian women preparing food while a young man watches. A couple asian women cook food in front of a man.",
+    "contradiction_pair": "Two asian women preparing food while a young man watches. A white woman prepares food for a man."
+  },
+  {
+    "entailment_pair": "A medical team is performing a surgery. Surgery is being performed.",
+    "contradiction_pair": "A medical team is performing a surgery. No one is performing surgery."
+  },
+  {
+    "entailment_pair": "Children being show how things work. The children are touring the factory.",
+    "contradiction_pair": "Children being show how things work. The children are resting."
+  },
+  {
+    "entailment_pair": "A black and white dog looking up. The dog is looking  in the air.",
+    "contradiction_pair": "A black and white dog looking up. The cat is looking at the ball in the air."
+  },
+  {
+    "entailment_pair": "A group of people are laying in the grass under an umbrella. People laying in the grass under an umbrella.",
+    "contradiction_pair": "A group of people are laying in the grass under an umbrella. People laying in the grass sunbathing."
+  },
+  {
+    "entailment_pair": "Two women undressing and frolicking in the water. The women are naked and playing in the water.",
+    "contradiction_pair": "Two women undressing and frolicking in the water. The women are enemies."
+  },
+  {
+    "entailment_pair": "The two hockey players are down on the ice. The players have their skates on.",
+    "contradiction_pair": "The two hockey players are down on the ice. The players are getting ready for a game of polo."
+  },
+  {
+    "entailment_pair": "A man sitting on the left near a man walking along the side of a street with colorful buildings. Two men were seen near each other by the colorful buildings.",
+    "contradiction_pair": "A man sitting on the left near a man walking along the side of a street with colorful buildings. Both men were sitting."
+  },
+  {
+    "entailment_pair": "Five people are paddling a kayak in the ocean with the city behind them. A group of people are kayaking.",
+    "contradiction_pair": "Five people are paddling a kayak in the ocean with the city behind them. A group of friends are skiing away from the city."
+  },
+  {
+    "entailment_pair": "Young people are standing in the store. Young people are in a store.",
+    "contradiction_pair": "Young people are standing in the store. Young people have left the store."
+  },
+  {
+    "entailment_pair": "Young boy wearing waders standing on a dock fishing, other people are in the background. A boy fishes on a dock.",
+    "contradiction_pair": "Young boy wearing waders standing on a dock fishing, other people are in the background. A boy fishes on an empty dock."
+  },
+  {
+    "entailment_pair": "A woman holding a water bottle is running on the beach. A woman is exercising on the beach.",
+    "contradiction_pair": "A woman holding a water bottle is running on the beach. The women leisurely walks through the sand."
+  },
+  {
+    "entailment_pair": "The cyclist makes another push to try and keep his position after slowly down to round a corner. The cyclist tries hard in his race to maintain his position.",
+    "contradiction_pair": "The cyclist makes another push to try and keep his position after slowly down to round a corner. The cyclist tries hard in his race to fall back from his position."
+  },
+  {
+    "entailment_pair": "Men working in the ceiling of a subway station. The men are repairing the subway roof.",
+    "contradiction_pair": "Men working in the ceiling of a subway station. The men aren't repairing the subway roof."
+  },
+  {
+    "entailment_pair": "Three men in a small boat are being lowered toward the water. Three men prepare to not capsize the boat.",
+    "contradiction_pair": "Three men in a small boat are being lowered toward the water. Three men prepare to search for water in the desert."
+  },
+  {
+    "entailment_pair": "An older man with a yellow blouse is reading something while he stands on stage. A older man in a yellow blouse is reading on a stage",
+    "contradiction_pair": "An older man with a yellow blouse is reading something while he stands on stage. A older man in a yellow blouse is writing a novel on a stage."
+  },
+  {
+    "entailment_pair": "A man with sunglasses and earphones is on a city street holding an mp3 player in his hand. A man is outdoors with music.",
+    "contradiction_pair": "A man with sunglasses and earphones is on a city street holding an mp3 player in his hand. A man is sleeping with music."
+  },
+  {
+    "entailment_pair": "A group of opposing players are in the middle of a rugby game. This is the first game of the rugby season.",
+    "contradiction_pair": "A group of opposing players are in the middle of a rugby game. The second game of the softball season."
+  },
+  {
+    "entailment_pair": "A woman riding a scooter is in front of many other people riding scooters down the street. A woman is leading a group of people on scooters.",
+    "contradiction_pair": "A woman riding a scooter is in front of many other people riding scooters down the street. A few woman are leading a group of people on scooters."
+  },
+  {
+    "entailment_pair": "A woman with dark hair working on some colorful fabric. A woman with dark hair is handling textiles.",
+    "contradiction_pair": "A woman with dark hair working on some colorful fabric. A sad woman with blonde hair working on some colorful fabric."
+  },
+  {
+    "entailment_pair": "A woman in a black dress is standing in the distance waiting. The person is waiting for something.",
+    "contradiction_pair": "A woman in a black dress is standing in the distance waiting. The boy is waiting for someone to meet him"
+  },
+  {
+    "entailment_pair": "Two young children working together to operate a bicycle. they are working together",
+    "contradiction_pair": "Two young children working together to operate a bicycle. they are working seperately"
+  },
+  {
+    "entailment_pair": "Two young men play roller hockey on an indoor rink while a referee looks on near the goal net. Two men play roller hockey",
+    "contradiction_pair": "Two young men play roller hockey on an indoor rink while a referee looks on near the goal net. Two woman compete to score the most shots in a roller hockey game"
+  },
+  {
+    "entailment_pair": "2 women are sitting and a man is standing while he eats. The two women are sitting and the man is eating.",
+    "contradiction_pair": "2 women are sitting and a man is standing while he eats. The two women are standing while the man is eating."
+  },
+  {
+    "entailment_pair": "A little boy batting with a red helmet on. A little boy is wearing a red helmet.",
+    "contradiction_pair": "A little boy batting with a red helmet on. A little boy is wearing a blue helmet."
+  },
+  {
+    "entailment_pair": "A man in silver car talking on cellphone and another man standing on sidewalk. The man in the silver car is on the cellphone.",
+    "contradiction_pair": "A man in silver car talking on cellphone and another man standing on sidewalk. The man in the silver car is on the sidewalk."
+  },
+  {
+    "entailment_pair": "People dressed in all white are looking at some shaved lambs. People have shaved lambs.",
+    "contradiction_pair": "People dressed in all white are looking at some shaved lambs. People have not shaved lambs."
+  },
+  {
+    "entailment_pair": "A man wearing a black shirt, jeans and a cap is outside jumping in the air, causing the liquid in his cup to splash. The cup is filled with liquid.",
+    "contradiction_pair": "A man wearing a black shirt, jeans and a cap is outside jumping in the air, causing the liquid in his cup to splash. The cup is filled to the brim with cereal."
+  },
+  {
+    "entailment_pair": "A girl with brown hair sitting on a lawn chair. A girl is outside sitting on a lawn chair.",
+    "contradiction_pair": "A girl with brown hair sitting on a lawn chair. A boy is inside."
+  },
+  {
+    "entailment_pair": "Man with facial hair wearing red and white Palestinian style headscarf. the man with facial hair is wearing Palestinan scarf",
+    "contradiction_pair": "Man with facial hair wearing red and white Palestinian style headscarf. the man is wearing Jordan scarf."
+  },
+  {
+    "entailment_pair": "A child dressed as Spiderman ringing a doorbell. The child is trick-or-treating as Spiderman.",
+    "contradiction_pair": "A child dressed as Spiderman ringing a doorbell. The child is swimming."
+  },
+  {
+    "entailment_pair": "Two young children riding a bus, one is holding a bottle and the other is holding a can. One of the children is holding a bottle and the other has a can.",
+    "contradiction_pair": "Two young children riding a bus, one is holding a bottle and the other is holding a can. One of the children is drinking grape soda from a bottle, the other is drinking dr. pepper from a bottle."
+  },
+  {
+    "entailment_pair": "A boy looking through a microscope. a boy is looking at something in a microscope",
+    "contradiction_pair": "A boy looking through a microscope. a boy is looking at dna in a book"
+  },
+  {
+    "entailment_pair": "A group of people rest near a hill and cliff. A group of people are taking a break.",
+    "contradiction_pair": "A group of people rest near a hill and cliff. A group of people are not taking a break."
+  },
+  {
+    "entailment_pair": "A man in a green jacket skies down a steep slope on fresh snow. The steep slope received a fresh batch of snow.",
+    "contradiction_pair": "A man in a green jacket skies down a steep slope on fresh snow. There were no men on the slopes."
+  },
+  {
+    "entailment_pair": "Two young women are playing baseball and one is in the midst of catching the ball while the other throws it to her. Girls are playing baseball.",
+    "contradiction_pair": "Two young women are playing baseball and one is in the midst of catching the ball while the other throws it to her. Girls are playing football."
+  },
+  {
+    "entailment_pair": "One man and one woman, with blue gloves on, putting something in a syringe into a cup of liquid. A man and a woman put something into a container.",
+    "contradiction_pair": "One man and one woman, with blue gloves on, putting something in a syringe into a cup of liquid. A man and a woman poured something out of a cup."
+  },
+  {
+    "entailment_pair": "A girl runs through sprinklers that shoot water out of the ground. A girl is running through sprinklers.",
+    "contradiction_pair": "A girl runs through sprinklers that shoot water out of the ground. A boy is running through sprinklers."
+  },
+  {
+    "entailment_pair": "Two men in white hard hats are working on a large object inside a chain-linked fence. Two men are working on a large object.",
+    "contradiction_pair": "Two men in white hard hats are working on a large object inside a chain-linked fence. Five girls are working on a small object."
+  },
+  {
+    "entailment_pair": "Two young boys sitting in water and digging in the sand. Two young boys are playing outside.",
+    "contradiction_pair": "Two young boys sitting in water and digging in the sand. Two young boys are watching a cartoon."
+  },
+  {
+    "entailment_pair": "A dog runs in the snow, a fence in the background. Dog runs away from the electric fence.",
+    "contradiction_pair": "A dog runs in the snow, a fence in the background. Dog runs to go near the electric fence."
+  },
+  {
+    "entailment_pair": "A group of people are riding public transportation. A group of people are catching a ride",
+    "contradiction_pair": "A group of people are riding public transportation. A group of people are gathered in a house"
+  },
+  {
+    "entailment_pair": "a woman wearing a purple dress with a blue backpack fixes her hair while wearing sunglasses a woman fixing hair.",
+    "contradiction_pair": "a woman wearing a purple dress with a blue backpack fixes her hair while wearing sunglasses a woman burning hair."
+  },
+  {
+    "entailment_pair": "Two women are doing dishes in their kitchen. They are cleaning the dishes",
+    "contradiction_pair": "Two women are doing dishes in their kitchen. They are breaking the dishes"
+  },
+  {
+    "entailment_pair": "A man dressed in orange performs for a small crowd outdoor crowd at a festival. A clown performs for a crowd.",
+    "contradiction_pair": "A man dressed in orange performs for a small crowd outdoor crowd at a festival. A clown performs for a crowd."
+  },
+  {
+    "entailment_pair": "A man dressed in orange speaks to a small outdoor crowd at a festival. An orange dressed man speaks.",
+    "contradiction_pair": "A man dressed in orange speaks to a small outdoor crowd at a festival. An blue dressed man speaks."
+  },
+  {
+    "entailment_pair": "A child smiling in a park A child is in the park",
+    "contradiction_pair": "A child smiling in a park A child is at home"
+  },
+  {
+    "entailment_pair": "A child smiling in a park A child is in the park",
+    "contradiction_pair": "A child smiling in a park A child is frowning in the park because he saw the Ice Iceream man."
+  },
+  {
+    "entailment_pair": "A child smiling in a park A child is smiling in the park.",
+    "contradiction_pair": "A child smiling in a park A child is at home"
+  },
+  {
+    "entailment_pair": "A child smiling in a park A child is smiling in the park.",
+    "contradiction_pair": "A child smiling in a park A child is frowning in the park because he saw the Ice Iceream man."
+  },
+  {
+    "entailment_pair": "A young couple conversing inside a hip dance club. A couple have a conversation inside a dance club.",
+    "contradiction_pair": "A young couple conversing inside a hip dance club. An elderly couple argue inside a reggae bar."
+  },
+  {
+    "entailment_pair": "The man on the bike is writing off road in the countryside. The countryside can be used for biking.",
+    "contradiction_pair": "The man on the bike is writing off road in the countryside. The countryside is not for biking."
+  },
+  {
+    "entailment_pair": "A man and a boy set up a grill on a sunny day. A man and boy setting up a grill.",
+    "contradiction_pair": "A man and a boy set up a grill on a sunny day. A man and girl setting up a grill on a sunny friday."
+  },
+  {
+    "entailment_pair": "Two people, one wearing a blue suit and the other one wearing orange is sitting in an audience. The people are  seated with others.",
+    "contradiction_pair": "Two people, one wearing a blue suit and the other one wearing orange is sitting in an audience. The people are ready to run in the race."
+  },
+  {
+    "entailment_pair": "A young girl skiing along side an adult The young girl is skiing.",
+    "contradiction_pair": "A young girl skiing along side an adult The young girl is snowboarding alongside an adult."
+  },
+  {
+    "entailment_pair": "Two kayakers interrupt a race and are about to hit competitors of the race. Two kayaks disrupt a race.",
+    "contradiction_pair": "Two kayakers interrupt a race and are about to hit competitors of the race. Two bikes disrupt a race."
+  },
+  {
+    "entailment_pair": "A little girl wearing a helmet pedals her bike down the street. The girl is riding a bike.",
+    "contradiction_pair": "A little girl wearing a helmet pedals her bike down the street. The girl is skating on a skateboard."
+  },
+  {
+    "entailment_pair": "A man in purple, white, and yellow on stilts. A man is wearing multiple colors.",
+    "contradiction_pair": "A man in purple, white, and yellow on stilts. All the men walk with canes."
+  },
+  {
+    "entailment_pair": "A snowboarder jumps over a wooden structure a snowboarder is jumping",
+    "contradiction_pair": "A snowboarder jumps over a wooden structure a dancer is practicing"
+  },
+  {
+    "entailment_pair": "A band with 2 singers and 2 guitar players is performing on a stage. A band with four members performing on a stage.",
+    "contradiction_pair": "A band with 2 singers and 2 guitar players is performing on a stage. A band with five members performing on an outdoor stage in a packed area."
+  },
+  {
+    "entailment_pair": "A boy sits under a bear with Einstein's picture on it. A boy sits in under a bear.",
+    "contradiction_pair": "A boy sits under a bear with Einstein's picture on it. A boy runs in a museum."
+  },
+  {
+    "entailment_pair": "A brunette woman wearing a black dress is sitting on a stone bench. A brunette woman is sitting.",
+    "contradiction_pair": "A brunette woman wearing a black dress is sitting on a stone bench. A dark haired women is jogging."
+  },
+  {
+    "entailment_pair": "A toddler plays with his wooden toy train set. Toddler playing with a toy train.",
+    "contradiction_pair": "A toddler plays with his wooden toy train set. Toddler is not playing with a toy."
+  },
+  {
+    "entailment_pair": "Woman coming out from a building in an Asian city. A woman comes out of a building in the eastern hemisphere.",
+    "contradiction_pair": "Woman coming out from a building in an Asian city. A dog runs out of a building in an Asian city."
+  },
+  {
+    "entailment_pair": "A female athlete is running after exiting a swimming pool. A female athlete runs",
+    "contradiction_pair": "A female athlete is running after exiting a swimming pool. A female athlete drowns"
+  },
+  {
+    "entailment_pair": "A large crowd of people, and at the side a gentleman having his picture taken by a photographer as he poses. A gentleman getting photographed as he poses.",
+    "contradiction_pair": "A large crowd of people, and at the side a gentleman having his picture taken by a photographer as he poses. A gentleman is getting photographed with no one around."
+  },
+  {
+    "entailment_pair": "Two men are standing and talking on a dock area. Two men are standing.",
+    "contradiction_pair": "Two men are standing and talking on a dock area. Three men are biting."
+  },
+  {
+    "entailment_pair": "A group of teens sit on steps watching a man and woman. A group of teens are watching people",
+    "contradiction_pair": "A group of teens sit on steps watching a man and woman. A group of teens are watching only a woman"
+  },
+  {
+    "entailment_pair": "Two kids playing basketball. Kids are playing",
+    "contradiction_pair": "Two kids playing basketball. Kids are practicing their skating."
+  },
+  {
+    "entailment_pair": "A woman with a fan near the street. A woman has a fan near the street.",
+    "contradiction_pair": "A woman with a fan near the street. A women is hot so she has a air conditioner near her to cool her down"
+  },
+  {
+    "entailment_pair": "A person sitting down hold 2 items and a camera around their neck holding an instrument. A person is holding an instrument.",
+    "contradiction_pair": "A person sitting down hold 2 items and a camera around their neck holding an instrument. A person is holding food."
+  },
+  {
+    "entailment_pair": "A man in a red sleeveless shirt curled up in front of a door. The man is curled in front of a door",
+    "contradiction_pair": "A man in a red sleeveless shirt curled up in front of a door. The man is pacing in front of a door"
+  },
+  {
+    "entailment_pair": "Several women wait outside in a city. Several women wait in the city.",
+    "contradiction_pair": "Several women wait outside in a city. Several women wait outside a restaurant in the village."
+  },
+  {
+    "entailment_pair": "A lady is riding down the road on a motorcycle with a person with a white helmet. A lady is riding down a road on a motorcycle.",
+    "contradiction_pair": "A lady is riding down the road on a motorcycle with a person with a white helmet. A lady is riding down a dirt runway as a passenger on a motorcycle."
+  },
+  {
+    "entailment_pair": "A man in blue shorts and a t-shirt is slicing tomatoes on a dining table. A man is slicing tomatoes.",
+    "contradiction_pair": "A man in blue shorts and a t-shirt is slicing tomatoes on a dining table. A man is slicing carrots."
+  },
+  {
+    "entailment_pair": "A group of people in business casual clothes sitting on blue chairs arranged in a circle around a laptop. People are sitting on blue chairs.",
+    "contradiction_pair": "A group of people in business casual clothes sitting on blue chairs arranged in a circle around a laptop. People are standing on red chairs."
+  },
+  {
+    "entailment_pair": "A little girl is brushing her teeth. The girl to brushes teeth.",
+    "contradiction_pair": "A little girl is brushing her teeth. The girl brushes hair."
+  },
+  {
+    "entailment_pair": "A dog is splashing water into the air as it runs through a wet field of grass. A dog takes chase through a field of grass.",
+    "contradiction_pair": "A dog is splashing water into the air as it runs through a wet field of grass. A dog takes chase through a subway."
+  },
+  {
+    "entailment_pair": "A woman traveler in blue jeans sits by a curb and waits. A woman is waiting on a curb.",
+    "contradiction_pair": "A woman traveler in blue jeans sits by a curb and waits. A woman is waiting on the beach."
+  },
+  {
+    "entailment_pair": "There is a performance with a man in a t-shirt and jeans with a woman in all black while an audience watches and laughs. The man and woman are performing.",
+    "contradiction_pair": "There is a performance with a man in a t-shirt and jeans with a woman in all black while an audience watches and laughs. The man and woman are at home."
+  },
+  {
+    "entailment_pair": "A group of women, who look unhappy, are sitting in a kitchen talking. Women are in the kitchen.",
+    "contradiction_pair": "A group of women, who look unhappy, are sitting in a kitchen talking. Some people are having a prayer."
+  },
+  {
+    "entailment_pair": "Blond lady kisses child on the cheek A lady is kissing the child on the cheek.",
+    "contradiction_pair": "Blond lady kisses child on the cheek A lady is giving a handshake to the child."
+  },
+  {
+    "entailment_pair": "Two women in colorful dresses are sweeping water out of the street while a man watches. Two women are being watched by someone.",
+    "contradiction_pair": "Two women in colorful dresses are sweeping water out of the street while a man watches. Two women are being watched by their mom."
+  },
+  {
+    "entailment_pair": "A breakdancer in red and black is pictured while in the middle of a complex move. A breakdancer is pictured while doing a complex move.",
+    "contradiction_pair": "A breakdancer in red and black is pictured while in the middle of a complex move. A breakdancer is pictured while doing nothing in front of a group of cheering people."
+  },
+  {
+    "entailment_pair": "A middle-aged white male with blue jeans, black gloves, no shirt and a hat is working on a roof. Work was being done on a roof.",
+    "contradiction_pair": "A middle-aged white male with blue jeans, black gloves, no shirt and a hat is working on a roof. Nobody was using black gloves."
+  },
+  {
+    "entailment_pair": "A young man is working very hard for his country. A young man is working for his country.",
+    "contradiction_pair": "A young man is working very hard for his country. A young woman is working for his country."
+  },
+  {
+    "entailment_pair": "A girl has a falcon resting on her hand, and a man with a microphone is talking to her while looking at the bird. A man talks to the girl",
+    "contradiction_pair": "A girl has a falcon resting on her hand, and a man with a microphone is talking to her while looking at the bird. A man interviews the prize winning jockey."
+  },
+  {
+    "entailment_pair": "two men standing in the snow, one looking at the camera, the other reading a paper by a sign. The two men are waiting in the snow, one with a camera.",
+    "contradiction_pair": "two men standing in the snow, one looking at the camera, the other reading a paper by a sign. Nobody is waiting in the snow."
+  },
+  {
+    "entailment_pair": "A competition match between two martial arts fighters. Two kung fu masters are competing against one another.",
+    "contradiction_pair": "A competition match between two martial arts fighters. Two kung fu masters are singing to one another."
+  },
+  {
+    "entailment_pair": "A happy Woman holding a guitar. A woman is holding a guitar.",
+    "contradiction_pair": "A happy Woman holding a guitar. A woman is holding a violin."
+  },
+  {
+    "entailment_pair": "Person in red-checked jacket with fur collar and dark stocking cap with head bowed. The person is keeping their head down",
+    "contradiction_pair": "Person in red-checked jacket with fur collar and dark stocking cap with head bowed. The person is looking up"
+  },
+  {
+    "entailment_pair": "A person playing with a black dog outdoors on a snowy lane with trees in the background and blue skies above. A person plays with a black dog",
+    "contradiction_pair": "A person playing with a black dog outdoors on a snowy lane with trees in the background and blue skies above. A person plays with a white cat"
+  },
+  {
+    "entailment_pair": "Two men facing off to waiting for game to begin. Two men wait for a game.",
+    "contradiction_pair": "Two men facing off to waiting for game to begin. Two women wait for a game."
+  },
+  {
+    "entailment_pair": "A young child in a striped sweatshirt brushes the hair of a younger child. A young child is brushing hair.",
+    "contradiction_pair": "A young child in a striped sweatshirt brushes the hair of a younger child. A young child is showering."
+  },
+  {
+    "entailment_pair": "A small girl dancing in a parade wearing bright red and gold clothes. A small girl is celebrating in a parade.",
+    "contradiction_pair": "A small girl dancing in a parade wearing bright red and gold clothes. The small girl is sitting at home, not celebrating."
+  },
+  {
+    "entailment_pair": "Chinese police helping ill people in bad weather. Chinese police are helping ill people in bad weather.",
+    "contradiction_pair": "Chinese police helping ill people in bad weather. Chinese police are helping ill people in good weather."
+  },
+  {
+    "entailment_pair": "An old woman in a long white skirt walks out of a shop on a stone road. An old woman wearing a long, white skirt visits shops along a stone road in London.",
+    "contradiction_pair": "An old woman in a long white skirt walks out of a shop on a stone road. A old woman wearing a short, white skirt visits shops along a stone road in London."
+  },
+  {
+    "entailment_pair": "A woman in a blue coat and dark boots. The woman wears dark boots.",
+    "contradiction_pair": "A woman in a blue coat and dark boots. A man has on a blue coat and boots."
+  },
+  {
+    "entailment_pair": "A woman with a bright blue satchel measures the blood pressure of an old woman sitting in a chair. The woman takes the other woman's blood pressure.",
+    "contradiction_pair": "A woman with a bright blue satchel measures the blood pressure of an old woman sitting in a chair. The doctor draws the old woman's blood."
+  },
+  {
+    "entailment_pair": "two black and white dogs fighting in the snow The animals fight in the snow.",
+    "contradiction_pair": "two black and white dogs fighting in the snow The animals exercising in the snow."
+  },
+  {
+    "entailment_pair": "A man in a brown leather coat is singing into a microphone. man is singing",
+    "contradiction_pair": "A man in a brown leather coat is singing into a microphone. man on microphone"
+  },
+  {
+    "entailment_pair": "The baby in the pink romper is smiling. The baby in the pink romper is happy.",
+    "contradiction_pair": "The baby in the pink romper is smiling. The baby in the blue romper is happy."
+  },
+  {
+    "entailment_pair": "A young girl sticking her toe in a large puddle. A girl is putting her foot by water.",
+    "contradiction_pair": "A young girl sticking her toe in a large puddle. A girl is not nearby water."
+  },
+  {
+    "entailment_pair": "A dark-skinned man smothered in white liquid. the man is covered in a liquid",
+    "contradiction_pair": "A dark-skinned man smothered in white liquid. the man is covered in a black liquid"
+  },
+  {
+    "entailment_pair": "A young girl is holding a long thin yellow balloon. There is a girl holding a balloon.",
+    "contradiction_pair": "A young girl is holding a long thin yellow balloon. There is a girl letting go of a balloon outdoors."
+  },
+  {
+    "entailment_pair": "a boy cleans the bubbles off his face. A boy is cleaning bubbles off his face.",
+    "contradiction_pair": "a boy cleans the bubbles off his face. A boy is  putting bubbles on his face."
+  },
+  {
+    "entailment_pair": "a young boy wearing a yellow shirt walking on the beach carrying a surfboard A young boy is  walking on the beach.",
+    "contradiction_pair": "a young boy wearing a yellow shirt walking on the beach carrying a surfboard The boy is walking with a snowboard."
+  },
+  {
+    "entailment_pair": "Two dogs play in the grass. The two dogs are playing.",
+    "contradiction_pair": "Two dogs play in the grass. The dogs are sleeping."
+  },
+  {
+    "entailment_pair": "A toddler runs toward the camera at a park. The toddler runs at the park.",
+    "contradiction_pair": "A toddler runs toward the camera at a park. The teenager runs at the park."
+  },
+  {
+    "entailment_pair": "A man wearing a plaid short-sleeve shirt and light brown pants jumps high in the air in front of mist covered mountains. The man is in front of mountains.",
+    "contradiction_pair": "A man wearing a plaid short-sleeve shirt and light brown pants jumps high in the air in front of mist covered mountains. The man is hiking/backpacking across New York City."
+  },
+  {
+    "entailment_pair": "Wonderful clear skies and beautiful night. It was not stormy.",
+    "contradiction_pair": "Wonderful clear skies and beautiful night. It was raining."
+  },
+  {
+    "entailment_pair": "A person wearing white socks and black shoes is in front of a microphone. The person is in front of a microphone.",
+    "contradiction_pair": "A person wearing white socks and black shoes is in front of a microphone. The person is behind a microphone."
+  },
+  {
+    "entailment_pair": "Two people, a man in all black and a woman in white, are dancing. People are dancing.",
+    "contradiction_pair": "Two people, a man in all black and a woman in white, are dancing. No one is dancing."
+  },
+  {
+    "entailment_pair": "This family needs a rest after their long walk so they stop at the park to feed the pigeons. The family is on a break",
+    "contradiction_pair": "This family needs a rest after their long walk so they stop at the park to feed the pigeons. The family is on the road"
+  },
+  {
+    "entailment_pair": "An old man with white hair in a red hat An old man with white hair wears a red hat.",
+    "contradiction_pair": "An old man with white hair in a red hat An old man with white hair wears a blue hat."
+  },
+  {
+    "entailment_pair": "The young lady, in the black and blue shirt, is blow drying and brushing her hair, while another woman watches. A lady is blow drying while another woman watches.",
+    "contradiction_pair": "The young lady, in the black and blue shirt, is blow drying and brushing her hair, while another woman watches. A man is getting ready to go out as his friend watches."
+  },
+  {
+    "entailment_pair": "A man sitting in a chair in the middle of a group of people. A man is in the middle a group of people.",
+    "contradiction_pair": "A man sitting in a chair in the middle of a group of people. A man is outside of a group of people."
+  },
+  {
+    "entailment_pair": "A skateboarder in an ally doing tricks while jumping over panels. A skateboarder is doing tricks",
+    "contradiction_pair": "A skateboarder in an ally doing tricks while jumping over panels. A skateboarder is standing still"
+  },
+  {
+    "entailment_pair": "A woman in a skirt and cowboy hat and a woman in pink pants with an exposed midriff are walking down the street looking at the shops. Women are walking down the street.",
+    "contradiction_pair": "A woman in a skirt and cowboy hat and a woman in pink pants with an exposed midriff are walking down the street looking at the shops. Nuns are walking down the street."
+  },
+  {
+    "entailment_pair": "Lady dressed in white on blanket in middle of crowd. The lady dressed in white.",
+    "contradiction_pair": "Lady dressed in white on blanket in middle of crowd. The lady dressed in black."
+  },
+  {
+    "entailment_pair": "Several people on a beach, and a ball. The people are on sand.",
+    "contradiction_pair": "Several people on a beach, and a ball. The people are in water."
+  },
+  {
+    "entailment_pair": "A crowd of people, with a man checking his phone facing you. A man is checking his phone.",
+    "contradiction_pair": "A crowd of people, with a man checking his phone facing you. A man is trying to see the pen"
+  },
+  {
+    "entailment_pair": "The lady is walking to class in the snow. The lady is walking to class.",
+    "contradiction_pair": "The lady is walking to class in the snow. It hadn't snowed for months."
+  },
+  {
+    "entailment_pair": "A woman is surprised to have her picture taken on this fall day outside Spaulding's women's store. A woman has her picture taken.",
+    "contradiction_pair": "A woman is surprised to have her picture taken on this fall day outside Spaulding's women's store. She remains unsurprised."
+  },
+  {
+    "entailment_pair": "Members of a band perform dressed in white while the drummer sits behind them. A band performs.",
+    "contradiction_pair": "Members of a band perform dressed in white while the drummer sits behind them. A choir performs."
+  },
+  {
+    "entailment_pair": "A man walks down the street past a brick building with white graffiti on it. The man walking down the street is near a brick building.",
+    "contradiction_pair": "A man walks down the street past a brick building with white graffiti on it. The woman walking down the street is going home."
+  },
+  {
+    "entailment_pair": "A young man preparing food with diners in the background The man is preparing food for his customers.",
+    "contradiction_pair": "A young man preparing food with diners in the background The man is preparing nothing for his customers."
+  },
+  {
+    "entailment_pair": "one boy playing a snooker indoor A boy is using the snooker he is playing with.",
+    "contradiction_pair": "one boy playing a snooker indoor A boy is not using the snooker he is playing with."
+  },
+  {
+    "entailment_pair": "A boy kicks a giant baseball while a group of children watch. The boy is kicking a ball while the rest of the children are looking him.",
+    "contradiction_pair": "A boy kicks a giant baseball while a group of children watch. The boy is catching the ball while nobody is looking at him."
+  },
+  {
+    "entailment_pair": "An all black cat with bright green eyes has caught a gray mouse. A black cat and a gray mouse",
+    "contradiction_pair": "An all black cat with bright green eyes has caught a gray mouse. A white cat and a gray mouse"
+  },
+  {
+    "entailment_pair": "An all black cat with bright green eyes has caught a gray mouse. A black cat caught a mouse",
+    "contradiction_pair": "An all black cat with bright green eyes has caught a gray mouse. A white cat and a gray mouse"
+  },
+  {
+    "entailment_pair": "Woman and young lady sit on the sidewalk while young man plays flute in background. They are in front of the music.",
+    "contradiction_pair": "Woman and young lady sit on the sidewalk while young man plays flute in background. They are behind the music."
+  },
+  {
+    "entailment_pair": "A Native American pow wow is being demonstrated to onlookers. They are performing in front of people.",
+    "contradiction_pair": "A Native American pow wow is being demonstrated to onlookers. They are in an empty museum."
+  },
+  {
+    "entailment_pair": "Four men are hanging out in front of a building. There are four men hanging out.",
+    "contradiction_pair": "Four men are hanging out in front of a building. There are four girls  hanging out."
+  },
+  {
+    "entailment_pair": "A man is doing a headstand, balanced on a bottle, on a street corner. A man is  balancing on a bottle outside",
+    "contradiction_pair": "A man is doing a headstand, balanced on a bottle, on a street corner. A man is surrounded by people, balancing on a bottle inside."
+  },
+  {
+    "entailment_pair": "The man in dark clothes and glasses sat on the rock with the baby. the man sat with the baby",
+    "contradiction_pair": "The man in dark clothes and glasses sat on the rock with the baby. the man sat on the baby"
+  },
+  {
+    "entailment_pair": "A female in a pink shirt and black pants in a harness looks thrilled. The woman is in a shirt and pants.",
+    "contradiction_pair": "A female in a pink shirt and black pants in a harness looks thrilled. The woman looks bored."
+  },
+  {
+    "entailment_pair": "A blond woman walking a plaza in front of brightly colored buildings. A blonde woman is walking in front of bright buildings.",
+    "contradiction_pair": "A blond woman walking a plaza in front of brightly colored buildings. A blonde woman is walking in front of dark buildings."
+  },
+  {
+    "entailment_pair": "A mountain climber scales a steep rock face. A mountain climber is on a rock face.",
+    "contradiction_pair": "A mountain climber scales a steep rock face. The mountain climber is climbing the side of a building."
+  },
+  {
+    "entailment_pair": "man in t-shirt and shorts doing a backflip on a sand hill. The man is on sand.",
+    "contradiction_pair": "man in t-shirt and shorts doing a backflip on a sand hill. The man is on the pavement near the ocean."
+  },
+  {
+    "entailment_pair": "A very happy boy is climbing a pole on a porch in a backyard. The boy is happy.",
+    "contradiction_pair": "A very happy boy is climbing a pole on a porch in a backyard. The boy is sad."
+  },
+  {
+    "entailment_pair": "An old man smiling at the camera in front of a rocky, barren patch of land. An old man smiles at the camera in front of a rocky land.",
+    "contradiction_pair": "An old man smiling at the camera in front of a rocky, barren patch of land. A old man is sad."
+  },
+  {
+    "entailment_pair": "two people wearing bright green shirts and dark pants are standing next to a white and blue van with a black and green stripe. The two people are standing next to a van. ",
+    "contradiction_pair": "two people wearing bright green shirts and dark pants are standing next to a white and blue van with a black and green stripe. The three people are waiting for their friend to show up."
+  },
+  {
+    "entailment_pair": "Two surgeons performing a surgery. Two doctors doing a surgery.",
+    "contradiction_pair": "Two surgeons performing a surgery. Seven doctors doing a surgery."
+  },
+  {
+    "entailment_pair": "A blond woman wearing a hat. The hat is worn by the lady.",
+    "contradiction_pair": "A blond woman wearing a hat. The hat is black like her hair."
+  },
+  {
+    "entailment_pair": "A man dressed in yellow and black is performing a magic trick at a marina. A man is performing a magic trick.",
+    "contradiction_pair": "A man dressed in yellow and black is performing a magic trick at a marina. A man is performing a song."
+  },
+  {
+    "entailment_pair": "A pair of hands being washed in a sink. Hands are being washed in a sink.",
+    "contradiction_pair": "A pair of hands being washed in a sink. Hands are being washed in a tub."
+  },
+  {
+    "entailment_pair": "Photo is of a female bicyclist(#9) as she rides a red bicycle down a street lined with caution cones. A female bicyclist is wearing a number for a race.",
+    "contradiction_pair": "Photo is of a female bicyclist(#9) as she rides a red bicycle down a street lined with caution cones. A male bicyclist rides his morotcycle down a construction site littered with traffic cones."
+  },
+  {
+    "entailment_pair": "Teacher explains opportunity to an overweight woman in a yellow shirt. The teacher explains a lesson to an overweight woman.",
+    "contradiction_pair": "Teacher explains opportunity to an overweight woman in a yellow shirt. The male teacher is in class."
+  },
+  {
+    "entailment_pair": "Two dogs are chasing each other on green grass. Two dogs are on the green grass",
+    "contradiction_pair": "Two dogs are chasing each other on green grass. Two dogs are on the green bed"
+  },
+  {
+    "entailment_pair": "Two men boxing in a wired cage. A man will get hit.",
+    "contradiction_pair": "Two men boxing in a wired cage. A woman will get hit."
+  },
+  {
+    "entailment_pair": "People stand in a warehouse. People are in a warehouse.",
+    "contradiction_pair": "People stand in a warehouse. People are in a museum."
+  },
+  {
+    "entailment_pair": "A girl is sitting on the beach and appears to be approaching a hit on the head by a plastic inflated hammer. The girl is nearing the plastic inflated hammer.",
+    "contradiction_pair": "A girl is sitting on the beach and appears to be approaching a hit on the head by a plastic inflated hammer. The girl is getting further away from the plastic inflated hammer."
+  },
+  {
+    "entailment_pair": "A BMX biker shoots up into the air. The bike goes up in the air",
+    "contradiction_pair": "A BMX biker shoots up into the air. The bike did not start."
+  },
+  {
+    "entailment_pair": "Two college students talking about their class they have. Two college students are talking.",
+    "contradiction_pair": "Two college students talking about their class they have. Two high school students are talking."
+  },
+  {
+    "entailment_pair": "A girl kicks a ball with three girls doing the same in the background. A girl kicks a ball.",
+    "contradiction_pair": "A girl kicks a ball with three girls doing the same in the background. Four girls kick a ball."
+  },
+  {
+    "entailment_pair": "Two beige dogs are playing in the snow. The dogs are playing in the backyard.",
+    "contradiction_pair": "Two beige dogs are playing in the snow. The dogs are playing indoors"
+  },
+  {
+    "entailment_pair": "two people riding a motorcycle together on a sunny day. people are riding a motorcycle",
+    "contradiction_pair": "two people riding a motorcycle together on a sunny day. people are riding a truck"
+  },
+  {
+    "entailment_pair": "A man in a blue shirt helping a man in a red shirt fix a trail bike A man fixes a trail bike.",
+    "contradiction_pair": "A man in a blue shirt helping a man in a red shirt fix a trail bike A woman fixes a trail bike."
+  },
+  {
+    "entailment_pair": "A man in a blue shirt helping a man in a red shirt fix a trail bike Two people fix a trail bike.",
+    "contradiction_pair": "A man in a blue shirt helping a man in a red shirt fix a trail bike A woman fixes a trail bike."
+  },
+  {
+    "entailment_pair": "Three elderly women walking from behind. Three old women are walking.",
+    "contradiction_pair": "Three elderly women walking from behind. Three young women are walking."
+  },
+  {
+    "entailment_pair": "a band playing a show for a group on fans. A musical group is performing.",
+    "contradiction_pair": "a band playing a show for a group on fans. A musical group is sleeping."
+  },
+  {
+    "entailment_pair": "2 small children are in boat floating in the water. Two children are in the boat",
+    "contradiction_pair": "2 small children are in boat floating in the water. Two children are in the water"
+  },
+  {
+    "entailment_pair": "An elderly couple dancing in a restaurant while there grandson hides his face. An elderly couple dancing in a restaurant while there grandson hides his face and",
+    "contradiction_pair": "An elderly couple dancing in a restaurant while there grandson hides his face. No one is dancing."
+  },
+  {
+    "entailment_pair": "An elderly couple dancing in a restaurant while there grandson hides his face. An elderly couple dancing in a restaurant.",
+    "contradiction_pair": "An elderly couple dancing in a restaurant while there grandson hides his face. No one is dancing."
+  },
+  {
+    "entailment_pair": "A shirtless man wearing long pants is doing a skateboard trick in a metropolitan area where a man and woman are walking away from the camera. The man is performing tricks on his board.",
+    "contradiction_pair": "A shirtless man wearing long pants is doing a skateboard trick in a metropolitan area where a man and woman are walking away from the camera. The man is performing tricks on his rollerskates."
+  },
+  {
+    "entailment_pair": "A group of people talking at tables. The people are talking at tables.",
+    "contradiction_pair": "A group of people talking at tables. The people are talking at podiums."
+  },
+  {
+    "entailment_pair": "A child on a plastic sled. The child is on a sled.",
+    "contradiction_pair": "A child on a plastic sled. The child is on a bike."
+  },
+  {
+    "entailment_pair": "A woman with sunglasses on her head is carrying a blond toddler. a woman carries a kid.",
+    "contradiction_pair": "A woman with sunglasses on her head is carrying a blond toddler. a woman carries her dad after he is tired from school"
+  },
+  {
+    "entailment_pair": "A woman in a beige blazer and sunglasses stares toward a man in a striped t-shirt, who is staring at two smiling women in military attire on a city sidewalk. A woman stares at the man who stares at two other women.",
+    "contradiction_pair": "A woman in a beige blazer and sunglasses stares toward a man in a striped t-shirt, who is staring at two smiling women in military attire on a city sidewalk. A woman is minding her own business."
+  },
+  {
+    "entailment_pair": "A person wearing a purple helmet is snowboarding down a hillside. A person is wearing a face helmet outside.",
+    "contradiction_pair": "A person wearing a purple helmet is snowboarding down a hillside. A person is wearing a helmet indoors"
+  },
+  {
+    "entailment_pair": "A person wearing a purple helmet is snowboarding down a hillside. A person is wearing a helmet outside.",
+    "contradiction_pair": "A person wearing a purple helmet is snowboarding down a hillside. A person is wearing a helmet indoors"
+  },
+  {
+    "entailment_pair": "Soldier sitting on top of Jeep holding a machine gun and soldier sitting inside. The soldiers are travelling in a Jeep.",
+    "contradiction_pair": "Soldier sitting on top of Jeep holding a machine gun and soldier sitting inside. The soldiers are travelling in a minivan."
+  },
+  {
+    "entailment_pair": "Three people looking concerned facing us, a girl in a backback facing away. One of the people is a girl.",
+    "contradiction_pair": "Three people looking concerned facing us, a girl in a backback facing away. None of the people are girls."
+  },
+  {
+    "entailment_pair": "a lady walking down the street holding something on top of her head A lady walks down the street.",
+    "contradiction_pair": "a lady walking down the street holding something on top of her head A lady sits on the street."
+  },
+  {
+    "entailment_pair": "A long-haired musician, playing his guitar in a performance. A musician, playing his guitar in a performance.",
+    "contradiction_pair": "A long-haired musician, playing his guitar in a performance. A long-haired musician, playing his drums and singing in a performance."
+  },
+  {
+    "entailment_pair": "A little boy, playing t-ball on a sunny day with his dad watching from behind the fence. On a sunny day, a Dad is watching his son  play t-ball.",
+    "contradiction_pair": "A little boy, playing t-ball on a sunny day with his dad watching from behind the fence. A little girl is playing t-ball, while her Dad watches her."
+  },
+  {
+    "entailment_pair": "A small child stepping away from a crowd-lined street in front of a band marching in a parade. There is a kid watching a parade on the street.",
+    "contradiction_pair": "A small child stepping away from a crowd-lined street in front of a band marching in a parade. There is a kid leading a parade on the street."
+  },
+  {
+    "entailment_pair": "A check with a green shirt uses a blowtorch on some food. A blowtorch is being used on food, by a person in a green shirt.",
+    "contradiction_pair": "A check with a green shirt uses a blowtorch on some food. The check is using a match to heat up food."
+  },
+  {
+    "entailment_pair": "An Asian storefront with bikes and people walking. The storefront has bikes.",
+    "contradiction_pair": "An Asian storefront with bikes and people walking. There were no bikes at the asian storefront."
+  },
+  {
+    "entailment_pair": "Two people street cleaning by hand and with machine. The street is being cleaned.",
+    "contradiction_pair": "Two people street cleaning by hand and with machine. The street is being demolished."
+  },
+  {
+    "entailment_pair": "A man in a pointed hat carries many large bags full of food down a city street. A man is carrying groceries down a street.",
+    "contradiction_pair": "A man in a pointed hat carries many large bags full of food down a city street. A man is carrying bowling balls down a street."
+  },
+  {
+    "entailment_pair": "A man on crutches in a red, blue, and white uniform is standing on a football field looking up at the sky. The man on crutches is in a red, blue, and white uniform. ",
+    "contradiction_pair": "A man on crutches in a red, blue, and white uniform is standing on a football field looking up at the sky. The man is standing on the beach."
+  },
+  {
+    "entailment_pair": "Two women are shaking hands on a tennis court. There are two women on a tennis court.",
+    "contradiction_pair": "Two women are shaking hands on a tennis court. The two women are at home baking cookies."
+  },
+  {
+    "entailment_pair": "A rugby scrum is formed on field made almost entirely of mud. The team is playing in mud.",
+    "contradiction_pair": "A rugby scrum is formed on field made almost entirely of mud. The team is playing in snow."
+  },
+  {
+    "entailment_pair": "A man in a park is leaning on a bar looking, towards the camera while a boy in the background is leaning over a bar, and a lady with a bag is reaching towards a girl. The woman reaches towards a girl.",
+    "contradiction_pair": "A man in a park is leaning on a bar looking, towards the camera while a boy in the background is leaning over a bar, and a lady with a bag is reaching towards a girl. The woman reaches towards a bird."
+  },
+  {
+    "entailment_pair": "A little girl sweeps a sidewalk. A child sweeps the sidewalk outdoors.",
+    "contradiction_pair": "A little girl sweeps a sidewalk. A child sweeps the floor indoors."
+  },
+  {
+    "entailment_pair": "One man laying outside in the shade of a tree with a sunglasses on while reading a book. The man is in the shade of a tree.",
+    "contradiction_pair": "One man laying outside in the shade of a tree with a sunglasses on while reading a book. The man is in the shade of a book."
+  },
+  {
+    "entailment_pair": "Two boys stand in the surf. The boys are at the beach.",
+    "contradiction_pair": "Two boys stand in the surf. The boys are playing at the park."
+  },
+  {
+    "entailment_pair": "A bridesmaid and groomsmen walk down the aisle. Two people are in a wedding.",
+    "contradiction_pair": "A bridesmaid and groomsmen walk down the aisle. Two people are on a jet ski."
+  },
+  {
+    "entailment_pair": "Two children kick each other while being suspended from the ceiling. The two kids are kicking each other.",
+    "contradiction_pair": "Two children kick each other while being suspended from the ceiling. The two kids are hugging each other."
+  },
+  {
+    "entailment_pair": "A young boy in a green shirt is looking down and slightly smiling. The boy is dressed.",
+    "contradiction_pair": "A young boy in a green shirt is looking down and slightly smiling. The girl is smiling."
+  },
+  {
+    "entailment_pair": "A girl jumps in the grass. There is a girl jumping through a sprinkler in the yard in the grass.",
+    "contradiction_pair": "A girl jumps in the grass. There is not a girl jumping through a sprinkler in the yard."
+  },
+  {
+    "entailment_pair": "A balding man in a suit sitting on a chair with one leg raised speaking into a mic. A man speaks into a mic.",
+    "contradiction_pair": "A balding man in a suit sitting on a chair with one leg raised speaking into a mic. A woman speaks into a mic."
+  },
+  {
+    "entailment_pair": "Child holding an object that is on fire. The child is holding an object.",
+    "contradiction_pair": "Child holding an object that is on fire. The adult is dropping an object."
+  },
+  {
+    "entailment_pair": "A blond street worker wearing a white hard hat, orange shirt, jeans and a reflective jacket in front of a white truck and orange pylons. A street worker in front of a truck and pylons.",
+    "contradiction_pair": "A blond street worker wearing a white hard hat, orange shirt, jeans and a reflective jacket in front of a white truck and orange pylons. A street worker wearing a blue hat."
+  },
+  {
+    "entailment_pair": "A man standing behind the counter A man is standing.",
+    "contradiction_pair": "A man standing behind the counter A man is sitting behind a counter."
+  },
+  {
+    "entailment_pair": "The wood used for the seat portion of the bench is comprised of different colored slats. There is a wooden bench.",
+    "contradiction_pair": "The wood used for the seat portion of the bench is comprised of different colored slats. There is a fully metal bench."
+  },
+  {
+    "entailment_pair": "A person in a wetsuit is in midair while surfing. A person is surfing.",
+    "contradiction_pair": "A person in a wetsuit is in midair while surfing. A person is sleeping."
+  },
+  {
+    "entailment_pair": "A man and a woman wear funny masks and pretend to smoke large, fake cigars. Two people are having a good time.",
+    "contradiction_pair": "A man and a woman wear funny masks and pretend to smoke large, fake cigars. A couple is at their deathbed. "
+  },
+  {
+    "entailment_pair": "A vibrant tracker hikes through a scenic trail. The vibrant tracker hikes the trail.",
+    "contradiction_pair": "A vibrant tracker hikes through a scenic trail. The vibrant tracker sleeps on the ground."
+  },
+  {
+    "entailment_pair": "A brunette woman brushes her teeth alone. A woman is brushing her teeth.",
+    "contradiction_pair": "A brunette woman brushes her teeth alone. A blonde woman is brushing her teeth in the bedroom."
+  },
+  {
+    "entailment_pair": "A man with black gloves sits on someone's shoulders to take a picture. The man has his picture taken while on someone's shoulders.",
+    "contradiction_pair": "A man with black gloves sits on someone's shoulders to take a picture. A man with red gloves stands to have his photo taken."
+  },
+  {
+    "entailment_pair": "Extreme BMX rider completing a jump. A bike rider is jumping.",
+    "contradiction_pair": "Extreme BMX rider completing a jump. A bike rider has fallen."
+  },
+  {
+    "entailment_pair": "A little girl is playing outside in the cold on ice. A small girl is playing on frozen water.",
+    "contradiction_pair": "A little girl is playing outside in the cold on ice. A small boy is playing hockey outside."
+  },
+  {
+    "entailment_pair": "The man wearing blue jeans is fishing. The man is in pants and fishing.",
+    "contradiction_pair": "The man wearing blue jeans is fishing. The man is on a rollercoaster."
+  },
+  {
+    "entailment_pair": "A man wearing blue repairs the clay tiles on a roof using a yellow cement. A man repairs the house,",
+    "contradiction_pair": "A man wearing blue repairs the clay tiles on a roof using a yellow cement. A man used yellow cement to repair the floor from sun."
+  },
+  {
+    "entailment_pair": "The lady is singing at the door with two people in the background acting. The lady is competing in a competition while the others are acting",
+    "contradiction_pair": "The lady is singing at the door with two people in the background acting. The lady is competing in a dancing  competition while the others are acting"
+  },
+  {
+    "entailment_pair": "A Beautiful young lady dancing on a loop The woman is dancing.",
+    "contradiction_pair": "A Beautiful young lady dancing on a loop The woman is walking."
+  },
+  {
+    "entailment_pair": "Two children play doctor with their baby sibling. The children have been playing doctor.",
+    "contradiction_pair": "Two children play doctor with their baby sibling. The children have been dancing for one hour."
+  },
+  {
+    "entailment_pair": "Girls with a blue bucket is playing and splashing in the ocean water. A girl is playing at the beach.",
+    "contradiction_pair": "Girls with a blue bucket is playing and splashing in the ocean water. A boy is playing at the beach."
+  }
+]

@@ -1,0 +1,80 @@
+# Main fine-tuning runs — encoder models (3 epochs): 70 runs.
+# BERT-base, RoBERTa-base, BERT-large x objectives x 5 standard optimizer conditions.
+# Format: MODEL OBJECTIVE CONDITION
+# Seed is 42 (default). Use variance_runs.txt for seed 1, 2 replicates on BERT-base.
+
+# === BERT-base (encoder, 12 layers): 5 objectives x 5 conditions = 25 runs ===
+bert-base o1_mlm standard
+bert-base o1_mlm uniform_lr
+bert-base o1_mlm lora
+bert-base o1_mlm frozen_ln
+bert-base o1_mlm frozen_interior
+bert-base o2_nsp standard
+bert-base o2_nsp uniform_lr
+bert-base o2_nsp lora
+bert-base o2_nsp frozen_ln
+bert-base o2_nsp frozen_interior
+bert-base o3_span_denoise standard
+bert-base o3_span_denoise uniform_lr
+bert-base o3_span_denoise lora
+bert-base o3_span_denoise frozen_ln
+bert-base o3_span_denoise frozen_interior
+bert-base o4_simcse standard
+bert-base o4_simcse uniform_lr
+bert-base o4_simcse lora
+bert-base o4_simcse frozen_ln
+bert-base o4_simcse frozen_interior
+bert-base o5_barlow_twins standard
+bert-base o5_barlow_twins uniform_lr
+bert-base o5_barlow_twins lora
+bert-base o5_barlow_twins frozen_ln
+bert-base o5_barlow_twins frozen_interior
+
+# === RoBERTa-base (encoder, 12 layers): 4 objectives x 5 conditions = 20 runs (no NSP) ===
+roberta-base o1_mlm standard
+roberta-base o1_mlm uniform_lr
+roberta-base o1_mlm lora
+roberta-base o1_mlm frozen_ln
+roberta-base o1_mlm frozen_interior
+roberta-base o3_span_denoise standard
+roberta-base o3_span_denoise uniform_lr
+roberta-base o3_span_denoise lora
+roberta-base o3_span_denoise frozen_ln
+roberta-base o3_span_denoise frozen_interior
+roberta-base o4_simcse standard
+roberta-base o4_simcse uniform_lr
+roberta-base o4_simcse lora
+roberta-base o4_simcse frozen_ln
+roberta-base o4_simcse frozen_interior
+roberta-base o5_barlow_twins standard
+roberta-base o5_barlow_twins uniform_lr
+roberta-base o5_barlow_twins lora
+roberta-base o5_barlow_twins frozen_ln
+roberta-base o5_barlow_twins frozen_interior
+
+# === BERT-large (encoder, 24 layers): 5 objectives x 5 conditions = 25 runs ===
+bert-large o1_mlm standard
+bert-large o1_mlm uniform_lr
+bert-large o1_mlm lora
+bert-large o1_mlm frozen_ln
+bert-large o1_mlm frozen_interior
+bert-large o2_nsp standard
+bert-large o2_nsp uniform_lr
+bert-large o2_nsp lora
+bert-large o2_nsp frozen_ln
+bert-large o2_nsp frozen_interior
+bert-large o3_span_denoise standard
+bert-large o3_span_denoise uniform_lr
+bert-large o3_span_denoise lora
+bert-large o3_span_denoise frozen_ln
+bert-large o3_span_denoise frozen_interior
+bert-large o4_simcse standard
+bert-large o4_simcse uniform_lr
+bert-large o4_simcse lora
+bert-large o4_simcse frozen_ln
+bert-large o4_simcse frozen_interior
+bert-large o5_barlow_twins standard
+bert-large o5_barlow_twins uniform_lr
+bert-large o5_barlow_twins lora
+bert-large o5_barlow_twins frozen_ln
+bert-large o5_barlow_twins frozen_interior

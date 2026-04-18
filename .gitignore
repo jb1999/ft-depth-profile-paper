@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Results: track JSON reference results, exclude heavy artifacts
+results/**/*.pt
+results/**/*.safetensors
+results/**/*.bin
+results/**/*.ckpt
+results/**/representations/
+results/**/wandb/
+
+# Data downloads (corpus is tracked, but don't track other downloads)
+data/*
+!data/corpus/
+
+# Model checkpoints and artifacts
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+
+# Wandb
+wandb/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs_archive/
+
+# Tool caches
+.ruff_cache/
+
+# Lock file (platform-dependent)
+uv.lock
+
+# Archive (stashed/intermediate results not part of paper)
+archive/

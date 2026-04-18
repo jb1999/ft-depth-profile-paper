@@ -1,0 +1,231 @@
+{
+  "model": "rwkv-169m",
+  "timestamp": "2026-04-05T18:53:54.755614",
+  "seed": 42,
+  "n_batches": 2000,
+  "n_samples": 64000,
+  "metrics": {
+    "o1_causal_lm": {
+      "cosine_768": 0.0,
+      "cosine_128": 0.0,
+      "cosine_32": 0.0,
+      "pearson_correlation": 0.0,
+      "fisher_rep_cosine": 0.0,
+      "gradient_procrustes": 0.0
+    },
+    "o3_causal_span": {
+      "cosine_768": 1.1692675799131393,
+      "cosine_128": 1.2951954007148743,
+      "cosine_32": 1.2749234437942505,
+      "pearson_correlation": 1.1692675799131393,
+      "fisher_rep_cosine": 0.9992803164059296,
+      "gradient_procrustes": 1.2897592677412852
+    },
+    "o4_simcse": {
+      "cosine_768": 0.6701808571815491,
+      "cosine_128": 0.6152939796447754,
+      "cosine_32": 0.9515200071036816,
+      "pearson_correlation": 0.6701808571815491,
+      "fisher_rep_cosine": 1.0,
+      "gradient_procrustes": 1.224095558045364
+    },
+    "o5_barlow_twins": {
+      "cosine_768": 1.0959596037864685,
+      "cosine_128": 1.0936019122600555,
+      "cosine_32": 1.0574017092585564,
+      "pearson_correlation": 1.0959596037864685,
+      "fisher_rep_cosine": 0.9899707650765777,
+      "gradient_procrustes": 1.3518569130672033
+    }
+  },
+  "split_half": {
+    "o1_causal_lm": {
+      "half_1": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      },
+      "half_2": {
+        "cosine_768": 0.0,
+        "cosine_128": 0.0,
+        "cosine_32": 0.0,
+        "pearson_correlation": 0.0,
+        "fisher_rep_cosine": 0.0,
+        "gradient_procrustes": 0.0
+      }
+    },
+    "o3_causal_span": {
+      "half_1": {
+        "cosine_768": 1.1691433191299438,
+        "cosine_128": 1.294915646314621,
+        "cosine_32": 1.2660838663578033,
+        "pearson_correlation": 1.1691433191299438,
+        "fisher_rep_cosine": 0.9993216895963997,
+        "gradient_procrustes": 1.2817364640017825
+      },
+      "half_2": {
+        "cosine_768": 1.1692339181900024,
+        "cosine_128": 1.2952703833580017,
+        "cosine_32": 1.2832452058792114,
+        "pearson_correlation": 1.1692339181900024,
+        "fisher_rep_cosine": 0.9992377046728507,
+        "gradient_procrustes": 1.2825504016122862
+      }
+    },
+    "o4_simcse": {
+      "half_1": {
+        "cosine_768": 0.6714126169681549,
+        "cosine_128": 0.6166822910308838,
+        "cosine_32": 0.9512655772268772,
+        "pearson_correlation": 0.6714126169681549,
+        "fisher_rep_cosine": 1.0,
+        "gradient_procrustes": 1.2200540556771928
+      },
+      "half_2": {
+        "cosine_768": 0.6689841747283936,
+        "cosine_128": 0.6139405071735382,
+        "cosine_32": 0.9517559707164764,
+        "pearson_correlation": 0.6689841747283936,
+        "fisher_rep_cosine": 1.0,
+        "gradient_procrustes": 1.2180216110230975
+      }
+    },
+    "o5_barlow_twins": {
+      "half_1": {
+        "cosine_768": 1.089117668569088,
+        "cosine_128": 1.0828012451529503,
+        "cosine_32": 1.0379868894815445,
+        "pearson_correlation": 1.089117668569088,
+        "fisher_rep_cosine": 0.9912317898124456,
+        "gradient_procrustes": 1.3449540787590304
+      },
+      "half_2": {
+        "cosine_768": 1.1024922206997871,
+        "cosine_128": 1.1043363139033318,
+        "cosine_32": 1.0777604132890701,
+        "pearson_correlation": 1.1024922206997871,
+        "fisher_rep_cosine": 0.9885962195694447,
+        "gradient_procrustes": 1.3467282078743585
+      }
+    }
+  },
+  "rank_ordering": {
+    "cosine_768": [
+      "o1_causal_lm",
+      "o4_simcse",
+      "o5_barlow_twins",
+      "o3_causal_span"
+    ],
+    "cosine_128": [
+      "o1_causal_lm",
+      "o4_simcse",
+      "o5_barlow_twins",
+      "o3_causal_span"
+    ],
+    "cosine_32": [
+      "o1_causal_lm",
+      "o4_simcse",
+      "o5_barlow_twins",
+      "o3_causal_span"
+    ],
+    "pearson_correlation": [
+      "o1_causal_lm",
+      "o4_simcse",
+      "o5_barlow_twins",
+      "o3_causal_span"
+    ],
+    "fisher_rep_cosine": [
+      "o1_causal_lm",
+      "o5_barlow_twins",
+      "o3_causal_span",
+      "o4_simcse"
+    ],
+    "gradient_procrustes": [
+      "o1_causal_lm",
+      "o4_simcse",
+      "o3_causal_span",
+      "o5_barlow_twins"
+    ]
+  },
+  "split_half_rank_ordering": {
+    "half_1": {
+      "cosine_768": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "cosine_128": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "cosine_32": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "pearson_correlation": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "fisher_rep_cosine": [
+        "o1_causal_lm",
+        "o5_barlow_twins",
+        "o3_causal_span",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o3_causal_span",
+        "o5_barlow_twins"
+      ]
+    },
+    "half_2": {
+      "cosine_768": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "cosine_128": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "cosine_32": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "pearson_correlation": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o5_barlow_twins",
+        "o3_causal_span"
+      ],
+      "fisher_rep_cosine": [
+        "o1_causal_lm",
+        "o5_barlow_twins",
+        "o3_causal_span",
+        "o4_simcse"
+      ],
+      "gradient_procrustes": [
+        "o1_causal_lm",
+        "o4_simcse",
+        "o3_causal_span",
+        "o5_barlow_twins"
+      ]
+    }
+  }
+}
